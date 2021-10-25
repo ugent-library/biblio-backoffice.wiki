@@ -1,4 +1,5 @@
 List metadata fields of a publication record and whether they are mandatory and which label they need to obtain and which values are accepted.
+[(Excel version)](https://ugentbe.sharepoint.com/:x:/t/CA20.DataStewardTeam/ESCamqyI5pBCiXWtX9XR1v8B5ehncYGvI8wP2oxZHY-57Q?e=sizTpB)
 
 | metadata field                                            | new label | mandatory | cardinality | validation |
 |-----------------------------------------------------------|-----------|-----------|-------------|------------|
