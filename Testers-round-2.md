@@ -1,3 +1,3 @@
-input to be provided
+In round 2, testers are frequent and infrequent biblio users (i.e. users to often or occasionally add or edit publication in Biblio) to check the intuitiveness of Biblio and to report bugs, improvements, missing documentation etc. needed for release of Biblio with the minimal functionality also available in the current Biblio.
 
-* cvcxv
+* ...
