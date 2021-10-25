@@ -5,6 +5,5 @@ You can provide feedback, suggestions for improvements, questions etc by creatin
 * Select template ...
 * Give a title to your issue to summarize what you want to change
 * Describe the current situation and future, improved situations. Add screenshots to explain.
-* Assign the issue to @sdebodt
 * Select project "Biblio_testing"
 * Click green button "Submit new issue"
