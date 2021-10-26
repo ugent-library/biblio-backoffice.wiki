@@ -2,4 +2,5 @@ In round 1, testers from the University Library are identified to check the matu
 
 * Stefanie De Bodt 
 * Anniek Toye
-* ...
+* Rien De Raedt
+* Marthe Vandenbussche
