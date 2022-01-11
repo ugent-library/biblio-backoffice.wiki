@@ -3,4 +3,4 @@
 * Dirk.Demeulenaere@UGent.be
 * Marijke.Machtelinckx@UGent.be
 * Jan.Lammertyn@ugent.be
-* Nico Bohler?
+* ...
