@@ -10,10 +10,10 @@ ask them for candidates
 
 Based on researchData in Biblio:
 * Piet Termonia - contacted for test group
-* Long Tuan Ho -to contact for test group
-* Charlotte Maene / Peter Stevens ?
-* Thomas Hermans
-* Koen Ponnet
+* Long Tuan Ho - contacted for test group
+* Charlotte Maene (Peter Stevens) - contacted for test group
+* Thomas Hermans - contacted for test group
+* Koen Ponnet - contacted for test group
 
 agreed:
 * Jan.Lammertyn@ugent.be
