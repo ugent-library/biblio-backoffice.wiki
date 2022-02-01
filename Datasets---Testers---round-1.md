@@ -19,3 +19,4 @@ agreed:
 * Jan.Lammertyn@ugent.be
 * Koen Ponnet
 * Long Tuan Ho
+* Thomas Hermans - research group members (Marieke Paepen, ?)
