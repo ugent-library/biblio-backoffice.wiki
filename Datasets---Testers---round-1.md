@@ -17,4 +17,5 @@ Based on researchData in Biblio:
 
 agreed:
 * Jan.Lammertyn@ugent.be
-* ...
+* Koen Ponnet
+* Long Tuan Ho
