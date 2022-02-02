@@ -9,5 +9,4 @@ Publications:
 As of January 17th 
 * Inge Van Nieuwerburgh @ivnieuwe
 * Anniek Toye @anniektoye
-* (Rien De Raedt @rdraedt)
-* (Marthe Vandenbussche @mlvdnbus)
+* Biblio team
