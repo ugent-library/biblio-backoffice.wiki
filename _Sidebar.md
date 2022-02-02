@@ -6,4 +6,4 @@
 ## Biblio for datasets
 ## [Biblio for datasets](https://github.com/ugent-library/biblio-backend/wiki/Biblio-for-datasets)
 ### [Testers round 1](https://github.com/ugent-library/biblio-backend/wiki/Datasets---Testers---round-1)
-### [Testers round 2](https://github.com/ugent-library/biblio-backend/wiki/Datasets---Testers---round-2)
+### [Testers round 2](https://github.com/ugent-library/biblio-backend/wiki/Dataset-Testers---round-2)
