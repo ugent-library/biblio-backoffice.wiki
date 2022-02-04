@@ -22,6 +22,7 @@ Test group agreed:
 * Koen Ponnet
 * Long Tuan Ho
 * Thomas Hermans - research group members (Marieke Paepen, ?)
+* Pat
 
 Pilot group:
 TBD
