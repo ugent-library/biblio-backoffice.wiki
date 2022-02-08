@@ -9,7 +9,7 @@ ask them for candidates
 * HIRUZ.dmu@uzgent.be - contacted for test group
 * Marijke.Machtelinckx@UGent.be
 * Arne FRE - no response
-* Jeroen Galle
+
 
 Based on researchData in Biblio:
 * Piet Termonia - contacted for test group
@@ -24,6 +24,7 @@ Test group agreed:
 * Long Tuan Ho
 * Thomas Hermans - research group members (Marieke Paepen, ?)
 * Pat
+* Jeroen Galle
 
 Pilot group:
 TBD
