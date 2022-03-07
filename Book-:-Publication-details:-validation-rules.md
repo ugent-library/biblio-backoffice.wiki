@@ -56,7 +56,7 @@
 
 ## Place of publication
 
-* **internal name**: place_of_publication (biblio-backend) or place (librecat)
+* **internal name**: place_of_publication
 * **type**: string
 * **required**: false
 * **repeatable**: false
@@ -91,28 +91,28 @@
 
 ## ISSN
 
-* **internal name**: issn (biblio-backend) and publication_identifier.issn (librecat)
+* **internal name**: issn
 * **type**: array of strings
 * **required**: false
 * **repeatable**: true
 
 ## E-ISSN
 
-* **internal name**: eissn (biblio-backend) and publication_identifier.eissn (librecat)
+* **internal name**: eissn
 * **type**: array of strings
 * **required**: false
 * **repeatable**: true
 
 ## ISBN
 
-* **internal name**: isbn (biblio-backend) and publication_identifier.isbn (librecat)
+* **internal name**: isbn
 * **type**: array of strings
 * **required**: false
 * **repeatable**: true
 
 ## E-ISBN
 
-* **internal name**: eisbn (biblio-backend) and publication_identifier.eisbn (librecat)
+* **internal name**: eisbn
 * **type**: array of strings
 * **required**: false
 * **repeatable**: true
