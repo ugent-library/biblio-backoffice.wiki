@@ -3,14 +3,14 @@
 ## Research field
 
 * **internal name**: research_field
-* **type**: array of strings, each taken out of a fixed list of values
+* **type**: string
 * **required**: false
 * **repeatable**: true
 
 ## Keywords
 
 * **internal name**: keyword
-* **type**: array of strings
+* **type**: string
 * **required**: false
 * **repeatable**: true
 
