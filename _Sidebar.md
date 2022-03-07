@@ -4,6 +4,10 @@
 ### [Testers round 1](https://github.com/ugent-library/biblio-backend/wiki/Testers-round-1)
 ### [Testers round 2](https://github.com/ugent-library/biblio-backend/wiki/Testers-round-2)
 
+### [Validation rules Book - Publication details](https://github.com/ugent-library/biblio-backend/wiki/Book-:-Publication-details:-validation-rules)
+### [Validation rules Book - Additional info](https://github.com/ugent-library/biblio-backend/wiki/Book-:-Additional-information:-validation-rules)
+### [Validation rules Full text](https://github.com/ugent-library/biblio-backend/wiki/Publication-:-full-text-:-validation-rules)
+
 ## [Biblio for datasets](https://github.com/ugent-library/biblio-backend/wiki/Biblio-for-datasets)
 ### [Testers round 1](https://github.com/ugent-library/biblio-backend/wiki/Datasets---Testers---round-1)
 ### [Testers round 2](https://github.com/ugent-library/biblio-backend/wiki/Datasets-Testers---round-2)
