@@ -24,7 +24,7 @@
 ## Languages
 
 * **internal name**: language
-* **type**: array of strings
+* **type**: string
 * **required**: false
 * **repeatable**: true
 
@@ -32,10 +32,10 @@
 
 * **internal name**: publication_status
 * **type**: enumeration. Only one selection possible
-* **possible values**:
-  * Unpublished
-  * Accepted
-  * Published
+* **enumeration**:
+  * label: `Unpublished`, value: `unpublished`
+  * label: `Accepted`, value: `accepted`
+  * label: `Published`, value: `published`
 * **required**: false
 * **repeatable**: false
 
@@ -43,7 +43,7 @@
 
 * **internal name**: extern
 * **type**: boolean
-* **default value**: false
+* **default**: false
 * **required**: false
 * **repeatable**: false
 
@@ -51,7 +51,7 @@
 
 * **internal name**: year
 * **type**: string formatted as either YYYY or "s.d."
-* **required**: only when **status** is **public**
+* **required**: only when status is public
 * **repeatable**: false
 
 ## Place of publication
@@ -92,27 +92,27 @@
 ## ISSN
 
 * **internal name**: issn
-* **type**: array of strings
+* **type**: string
 * **required**: false
 * **repeatable**: true
 
 ## E-ISSN
 
 * **internal name**: eissn
-* **type**: array of strings
+* **type**: string
 * **required**: false
 * **repeatable**: true
 
 ## ISBN
 
 * **internal name**: isbn
-* **type**: array of strings
+* **type**: string
 * **required**: false
 * **repeatable**: true
 
 ## E-ISBN
 
 * **internal name**: eisbn
-* **type**: array of strings
+* **type**: string
 * **required**: false
 * **repeatable**: true
