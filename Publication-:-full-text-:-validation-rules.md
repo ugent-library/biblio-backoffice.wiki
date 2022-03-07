@@ -13,12 +13,12 @@
 * **type**: enumeration
 * **enumeration**:
 
-  * label: **Full text**, value: main_file
-  * label: **Colophon/Title page**, value: colophon
-  * label: **Data fact sheet**, value: data_fact_sheet
-  * label: **Peer review report**, value: peer_review_report
-  * label: **Table of contents**, value: table_of_contents
-  * label: **Contract/Agreement**, value: agreement
+  * label: `Full text`, value: `main_file`
+  * label: `Colophon/Title page`, value: `colophon`
+  * label: `Data fact sheet`, value: `data_fact_sheet`
+  * label: `Peer review report`, value: `peer_review_report`
+  * label: `Table of contents`, value: `table_of_contents`
+  * label: `Contract/Agreement, value: `agreement`
 
 * **default**: main_file 
 * **required**: false
@@ -30,10 +30,10 @@
 * **type**: enumeration
 * **enumeration**:
 
-  * label: **Publisher version/Version of record (VoR)**, value: publishedVersion
-  * label: **Author's original (AO)**, value: authorVersion
-  * label: **Author accepted manuscript (AAM)**, value: acceptedVersion
-  * label: **Corrected version of record (CVoR)**, value: updatedVersion
+  * label: `Publisher version/Version of record (VoR)`, value: `publishedVersion`
+  * label: `Author's original (AO), value: `authorVersion`
+  * label: `Author accepted manuscript (AAM)`, value: `acceptedVersion`
+  * label: `Corrected version of record (CVoR)`, value: `updatedVersion`
                                 
 * **required**: false
 * **repeatable**: false
@@ -44,9 +44,9 @@
   * **type**: enumeration
   * **enumeration**:
 
-    * label: **Open access**, value: open_access
-    * label: **Ugent access**, value: local
-    * label: **Private access**, value: closed
+    * label: `Open access`, value: `open_access`
+    * label: `Ugent access`, value: `local`
+    * label: `Private access`, value: `closed`
 
   * **default**: local
   * **required**: true
@@ -72,12 +72,12 @@
   * **enumeration**
 
     * label: "", value: ""
-    * label: **CC0 (1.0)**, value: CC0-1.0
-    * label: **CC BY (4.0)**, value: CC-BY-4.0
-    * label: **CC BY-NC (4.0)**, value: CC-BY-NC-4.0
-    * label: **CC BY-ND (4.0)**, value: CC-BY-ND-4.0
-    * label: **CC BY-NC-SA (4.0)**, value: CC-BY-NC-SA-4.0
-    * label: **CC BY-NC-ND (4.0)**, value: CC-BY-NC-ND-4.0
+    * label: `CC0 (1.0)`, value: `CC0-1.0`
+    * label: `CC BY (4.0)`, value: `CC-BY-4.0`
+    * label: `CC BY-NC (4.0)`, value: `CC-BY-NC-4.0`
+    * label: `CC BY-ND (4.0)`, value: `CC-BY-ND-4.0`
+    * label: `CC BY-NC-SA (4.0)`, value: `CC-BY-NC-SA-4.0`
+    * label: `CC BY-NC-ND (4.0)`, value: `CC-BY-NC-ND-4.0`
 
   * **default**: empty
   * **required**: false
