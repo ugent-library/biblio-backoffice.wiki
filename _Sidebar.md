@@ -8,3 +8,4 @@
 ### [Testers round 1](https://github.com/ugent-library/biblio-backend/wiki/Datasets---Testers---round-1)
 ### [Testers round 2](https://github.com/ugent-library/biblio-backend/wiki/Datasets-Testers---round-2)
 
+### [Validation rules](https://github.com/ugent-library/biblio-backend/wiki/Dataset:-validation-rules)
