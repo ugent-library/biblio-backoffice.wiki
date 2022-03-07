@@ -2,14 +2,14 @@
 
 ## Research field
 
-* **internal name**: research_field (biblio-backend) and subject (librecat)
+* **internal name**: research_field
 * **type**: array of strings, each taken out of a fixed list of values
 * **required**: false
 * **repeatable**: true
 
 ## Keywords
 
-* **internal name**: research_field (biblio-backend) and subject (librecat)
+* **internal name**: keyword
 * **type**: array of strings
 * **required**: false
 * **repeatable**: true
