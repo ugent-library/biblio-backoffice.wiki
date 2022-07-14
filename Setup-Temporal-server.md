@@ -22,7 +22,7 @@ services:
     ports:
       - 7233:7233
     volumes:
-      - /Users/nsteenla/data/temporal:/etc/temporal/config/dynamicconfig
+      - /Users/nsteenla/data/temporal/dynamicconfig:/etc/temporal/config/dynamicconfig
 
   temporal-admin-tools:
     container_name: temporal-admin-tools
