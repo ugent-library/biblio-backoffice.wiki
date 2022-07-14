@@ -61,7 +61,7 @@ docker exec temporal-admin-tools temporal-sql-tool --ep host.docker.internal -p 
 
 docker exec temporal-admin-tools temporal-sql-tool --ep host.docker.internal -p 5432 -u nsteenla -pw '' --pl postgres --db temporal_visibility_dev update-schema -d ./schema/postgresql/v96/visibility/versioned
 
-docker exec temporal-admin-tools curl --fail -X PUT http://host.docker.internal:9200/_template/temporal_visibility_v1_template -H "Content-Type: application/json" --data-binary "/etc/temporal/schema/elasticsearch/visibility/versioned/v1/index_template_v6.json" --write-out "\n"
+docker exec temporal-admin-tools curl --fail -X PUT http://host.docker.internal:9200/_template/temporal_visibility_v1_template -H "Content-Type: application/json" --data-binary "@/etc/temporal/schema/elasticsearch/visibility/versioned/v1/index_template_v6.json" --write-out "\n"
 
 docker exec temporal-admin-tools tctl --ns default namespace register --rd 1 --desc "Default namespace for Temporal Server."
 ```
