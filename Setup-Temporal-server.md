@@ -1,4 +1,4 @@
-### example docker-compose.yml
+### Example docker-compose.yml
 
 ```
 services:
@@ -65,3 +65,7 @@ docker exec temporal-admin-tools curl --fail -X PUT http://host.docker.internal:
 
 docker exec temporal-admin-tools tctl --ns default namespace register --rd 1 --desc "Default namespace for Temporal Server."
 ```
+
+### Useful links
+
+https://faun.pub/just-in-time-nomad-running-temporal-on-nomad-5fee139f37ea
