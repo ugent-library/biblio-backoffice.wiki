@@ -69,3 +69,6 @@ docker exec temporal-admin-tools tctl --ns default namespace register --rd 1 --d
 ### Useful links
 
 https://faun.pub/just-in-time-nomad-running-temporal-on-nomad-5fee139f37ea
+https://docs.temporal.io/blog/auto-setup/
+https://github.com/temporalio/docker-builds/blob/main/docker/auto-setup.sh
+https://docs.temporal.io/clusters/how-to-integrate-elasticsearch-into-a-temporal-cluster/
