@@ -14,3 +14,6 @@
 
 ### [Validation rules](https://github.com/ugent-library/biblio-backend/wiki/Dataset:-validation-rules)
 ### [Dataset examples](https://github.com/ugent-library/biblio-backend/wiki/Dataset-examples)
+
+## Development
+### [Setup Temporal server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Temporal-server)
