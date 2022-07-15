@@ -22,7 +22,7 @@ $ consul agent -dev
 Production deployment:
 https://learn.hashicorp.com/tutorials/nomad/production-deployment-guide-vm-with-consul
 
-## Configuration for a dev machine
+## Configuration for using nomad (single node) on your laptop
 
 In `/etc/nomad/nomad.hcl`: 
 
@@ -46,6 +46,12 @@ client {
 ```
 
 You need a `data_dir` which stores artefacts when running Nomad so: `sudo mkdir -p /opt/nomad/data`.
+
+## Starting Biblio backend with Nomad
+
+Get the code of the [biblio-backend.nomad] file. This is a job definition which will need to spin up a container in Nomad:
+
+
 
 ## Installing CNI tools to be able to use the "bridge" network mode:
 
