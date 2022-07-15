@@ -51,7 +51,27 @@ You need a `data_dir` which stores artefacts when running Nomad so: `sudo mkdir 
 
 Get the code of the [[biblio-backend.nomad]] file. This is a job definition which will need to spin up a container in Nomad:
 
+Running the job in Nomad:
 
+```bash
+$ nomad job run biblio-backend.nomad
+```
+
+Wait until the job finishes. You'll have an allocation which represent 3 running docker containers on your machine, managed by Nomad.
+
+Checking the logs of an allocation / docker. The ID of the allocation can be found by running `nomad job status biblio-backend`
+
+```bash
+$ nomad alloc logs -stderr <alloc-id>
+```
+
+You can dynamically make a change to the nomad file and then plan and run the job again to perform an update. Nomad does all the work of managing the containers for you:
+
+```bash
+$ nomad job plan biblio-backend.nomad
+# copy the run command with the -check parameter from the output
+$ nomad job run -check <priority> biblio-backend.nomad
+```
 
 ## Installing CNI tools to be able to use the "bridge" network mode:
 
