@@ -98,20 +98,20 @@ network.publish_host: 127.0.0.1
 
 NOMAD
 
-https://storiesfromtheherd.com/nomad-tips-and-tricks-766878dfebf4
-https://storiesfromtheherd.com/just-in-time-nomad-80f57cd403ca
-https://adri-v.medium.com/just-in-time-nomad-running-traefik-on-hashiqube-7d6dfd8ef9d8
-https://mykidong.medium.com/install-nomad-cluster-d9a40d2206f5 # cluster
-https://community.hetzner.com/tutorials/install-nomad-consul-cluster # cluster
-https://mrkaran.dev/posts/home-server-nomad/
-https://mrkaran.dev/posts/nomad-networking-explained/ # networking in nomad
-https://faun.pub/just-in-time-nomad-running-temporal-on-nomad-5fee139f37ea # temporal @ nomad
-https://atodorov.me/2021/07/09/logging-on-nomad-and-log-aggregation-with-loki/ # logging @ nomad
-https://danielabaron.me/blog/nomad-tips-and-tricks/ # tips 'n tricks
-https://github.com/hashicorp/nomad-guides
-https://learn.hashicorp.com/tutorials/nomad/stateful-workloads-host-volumes?in=nomad/stateful-workloads # mounting volumes
-https://www.nomadproject.io/docs/job-specification/volume
+https://storiesfromtheherd.com/nomad-tips-and-tricks-766878dfebf4  
+https://storiesfromtheherd.com/just-in-time-nomad-80f57cd403ca  
+https://adri-v.medium.com/just-in-time-nomad-running-traefik-on-hashiqube-7d6dfd8ef9d8  
+https://mykidong.medium.com/install-nomad-cluster-d9a40d2206f5 # cluster  
+https://community.hetzner.com/tutorials/install-nomad-consul-cluster # cluster  
+https://mrkaran.dev/posts/home-server-nomad/  
+https://mrkaran.dev/posts/nomad-networking-explained/ # networking in nomad  
+https://faun.pub/just-in-time-nomad-running-temporal-on-nomad-5fee139f37ea # temporal @ nomad  
+https://atodorov.me/2021/07/09/logging-on-nomad-and-log-aggregation-with-loki/ # logging @ nomad  
+https://danielabaron.me/blog/nomad-tips-and-tricks/ # tips 'n tricks  
+https://github.com/hashicorp/nomad-guides  
+https://learn.hashicorp.com/tutorials/nomad/stateful-workloads-host-volumes?in=nomad/stateful-workloads # mounting volumes  
+https://www.nomadproject.io/docs/job-specification/volume  
 
 CONSUL
 
-https://learn.hashicorp.com/tutorials/consul/get-started-service-discovery?in=consul/getting-started
+https://learn.hashicorp.com/tutorials/consul/get-started-service-discovery?in=consul/getting-started  
