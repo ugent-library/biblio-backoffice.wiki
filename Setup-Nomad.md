@@ -49,7 +49,7 @@ You need a `data_dir` which stores artefacts when running Nomad so: `sudo mkdir 
 
 ## Starting Biblio backend with Nomad
 
-Get the code of the [biblio-backend.nomad] file. This is a job definition which will need to spin up a container in Nomad:
+Get the code of the [[biblio-backend.nomad]] file. This is a job definition which will need to spin up a container in Nomad:
 
 
 
