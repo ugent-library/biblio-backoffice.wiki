@@ -57,9 +57,11 @@ Get the code of the [biblio-backend.nomad] file. This is a job definition which 
 
 https://discuss.hashicorp.com/t/failed-to-find-plugin-bridge-in-path/3095
 
+```bash
 $ curl -L -o cni-plugins.tgz https://github.com/containernetworking/plugins/releases/download/v0.8.1/cni-plugins-linux-amd64-v0.8.1.tgz
 $ sudo mkdir -p /opt/cni/bin
 $ sudo tar -C /opt/cni/bin -xzf cni-plugins.tgz
+```
 
 ## Working with postgres as a seperate service on your host (not managed by nomad)
 
