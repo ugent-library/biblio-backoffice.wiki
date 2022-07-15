@@ -17,3 +17,5 @@
 
 ## Development
 ### [Setup Temporal server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Temporal-server)
+
+### [Setup Nomad]
