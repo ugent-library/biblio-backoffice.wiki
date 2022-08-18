@@ -22,6 +22,10 @@ $ consul agent -dev
 Production deployment:
 https://learn.hashicorp.com/tutorials/nomad/production-deployment-guide-vm-with-consul
 
+## Configure DNS forwarding for Consul Service discovery
+
+See: [https://learn.hashicorp.com/tutorials/consul/dns-forwarding]
+
 ## Configuration for using nomad (single node) on your laptop
 
 In `/etc/nomad/nomad.hcl`: 
