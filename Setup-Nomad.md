@@ -46,6 +46,16 @@ server {
 client {
   enabled = true
   servers = ["127.0.0.1"]
+
+  host_volume "imagor" {
+    path      = "/path/to/imagor/data
+    read_only = false
+  }
+
+  host_volume "biblio_backend" {
+    path      = "/path/to/bibliobackend/data"
+    read_only = false
+  }
 }
 ```
 
