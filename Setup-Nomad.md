@@ -24,7 +24,7 @@ https://learn.hashicorp.com/tutorials/nomad/production-deployment-guide-vm-with-
 
 ## Configure DNS forwarding for Consul Service discovery
 
-See: [https://learn.hashicorp.com/tutorials/consul/dns-forwarding]
+See: https://learn.hashicorp.com/tutorials/consul/dns-forwarding
 
 ## Configuration for using nomad (single node) on your laptop
 
