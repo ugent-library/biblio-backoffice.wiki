@@ -11,6 +11,7 @@ services:
     environment:
       PORT: 8086
       IMAGOR_SECRET: replace-with-sha1-hmac-key
+      IMAGOR_DISABLE_ERROR_BODY: 1
       HTTP_LOADER_DISABLE: 1
       FILE_LOADER_BASE_DIR: /vol/files/root
       FILE_STORAGE_BASE_DIR: /vol/img
