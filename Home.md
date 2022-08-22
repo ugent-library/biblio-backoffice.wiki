@@ -30,8 +30,8 @@ Page | Description
 **[Roadmap](https://github.com/ugent-library/biblio-backend/wiki/Roadmap)** | Upcoming features
 **[Feedback](https://github.com/ugent-library/biblio-backend/wiki/Give-feedback-or-make-a-feature-request)** | Give feedback on Biblio
 **[Testing](https://github.com/ugent-library/biblio-backend/wiki/Testing)** | Test rounds of Biblio [to be created]
-**Integrations** | [to be created]
-**API** | [to be created]
+**Integrations** | _[to be created]_
+**API** | _[to be created]_
 
 ## Building Biblio – Development Documentation
 
@@ -42,4 +42,4 @@ Page | Description
 **Architecture** | Documents related to software architecture [to be linked]
 **Design Docs** | Documents related to engineering design documents [to be created]
 **Release and Deployment** | Documents related to release and deployment [to be linked]
-**[Validation](https://github.com/ugent-library/biblio-backend/wiki/Validation-rules-for-publications-and-datasets)** | Validation rules for publications and datasets
+**[Validation rules](https://github.com/ugent-library/biblio-backend/wiki/Validation-rules-for-publications-and-datasets)** | Validation rules for publications and datasets
