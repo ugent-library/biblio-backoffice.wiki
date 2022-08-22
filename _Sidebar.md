@@ -35,27 +35,24 @@ Testing
 
 </details>
 
-<details>
-<summary>
-Validation
-</summary>
-
-### [Validation rules](https://github.com/ugent-library/biblio-backend/wiki/Dataset:-validation-rules)
-
-</details>
-
-### [Dataset examples](https://github.com/ugent-library/biblio-backend/wiki/Dataset-examples)
-
 # Development
 <details>
-<summary>
-
-## [Onboarding](https://github.com/ugent-library/biblio-backend/wiki/Development)
-
-</summary>
+<summary><a href="https://github.com/ugent-library/biblio-backend/wiki/Onboarding">Onboarding</a></summary>
 
 * [Setup Temporal server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Temporal-server)
 * [Setup Nomad](https://github.com/ugent-library/biblio-backend/wiki/Setup-Nomad)
 * [Setup Imagor server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Imagor-server)
+
+</details>
+<details>
+<summary><a href="https://github.com/ugent-library/biblio-backend/wiki/Dataset:-validation-rules">Validation rules</a></summary>
+
+* Publications
+  * [Publication details](https://github.com/ugent-library/biblio-backend/wiki/Book-:-Publication-details:-validation-rules)
+  * [Full text](https://github.com/ugent-library/biblio-backend/wiki/Publication-:-full-text-:-validation-rules)
+  * [Additional information](https://github.com/ugent-library/biblio-backend/wiki/Book-:-Additional-information:-validation-rules)
+
+* Datasets
+  * [Dataset validation rules](https://github.com/ugent-library/biblio-backend/wiki/Dataset:-validation-rules)
 
 </details>
