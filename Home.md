@@ -1,6 +1,12 @@
 # Biblio Academic Bibliography – Research Space _AKA Biblio Back-end_
 _An academic bibliography for publications and datasets, and an institutional repository for publications._
 
+1. What is Biblio?
+2. Biblio Product – Evolution
+3. Building Biblio – Development Documentation
+
+## What is Biblio?
+
 **Biblio contains 200 years of publications and datasets by Ghent University researchers. Biblio allows UGent researchers to add, publish and share their UGent publications.**
 
 Their bibliography gets reviewed and curated by librarian experts, to make sure the bibliography gets the highest possible quality.
@@ -11,14 +17,18 @@ Their bibliography gets reviewed and curated by librarian experts, to make sure 
 - Biblio allows people to share expertise and connect to relevant peers.
 - Biblio allows researchers to get a better picture of their curriculum vitae, and reuse the data in other platforms.
 
-## Content of this wiki
+## Biblio Product – Evolution
 
 Product page | Description
 -- | --
+Features | What can Biblio do [to be created]
+What's new | Recent evolutions [to be created]
 Roadmap | Upcoming features [to be created]
 Testing & Feedback | How to test and give feedback [to be created]
 Integrations | [to be created]
 API | [to be linked]
+
+## Building Biblio – Development Documentation
 
 Building page | Description
 -- | --
