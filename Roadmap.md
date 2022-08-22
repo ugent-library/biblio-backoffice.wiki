@@ -14,3 +14,4 @@ Feature | | Category | Status |
 Feature | | Category |
 -- | -- | -- |
 **_MutantDB_ database** | _Creating a database for publications allowing to share drafts_ | Development architecture |
+**Table view** | _View records in Biblio in a table view next to the list view_ | Development architecture |
