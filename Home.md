@@ -39,6 +39,7 @@ Page | Description
 -- | --
 **[Onboarding](https://github.com/ugent-library/biblio-backend/wiki/Onboarding)** | Learn how to set up your environment
 **[Validation rules](https://github.com/ugent-library/biblio-backend/wiki/Validation-rules-for-publications-and-datasets)** | Validation rules for publications and datasets
+**[Examples: datasets](https://github.com/ugent-library/biblio-backend/wiki/Dataset-examples)**
 <!-- **Team** | Documents related to team structure [to be created] -->
 <!-- **Onboarding** | Documents related to new developer onboarding [to be created] -->
 <!-- **Architecture** | Documents related to software architecture [to be linked] -->
