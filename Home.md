@@ -24,7 +24,8 @@ Product page | Description
 Features | What can Biblio do [to be created]
 What's new | Recent evolutions [to be created]
 Roadmap | Upcoming features [to be created]
-Testing & Feedback | How to test and give feedback [to be created]
+Feedback | Give feedback on Biblio [to be created]
+Testing | Test rounds of Biblio [to be created]
 Integrations | [to be created]
 API | [to be linked]
 
@@ -37,4 +38,4 @@ Onboarding | Documents related to new developer onboarding [to be created]
 Architecture | Documents related to software architecture [to be linked]
 Design Docs | Documents related to engineering design documents [to be created]
 Release and Deployment | Documents related to release and deployment [to be linked]
-Testing | [to be linked]
+Validation | Validation rules for publications and datasets
