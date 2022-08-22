@@ -6,7 +6,7 @@ _Make sure to take a look at our [existing features](https://tally.so/features) 
 
 Fill in this form to discuss your requests: 
 
-<iframe
+[<iframe
   src="https://tally.so/embed/n0QGxZ?alignLeft=1&hideTitle=1&transparentBackground=1"
   width="100%"
   height="200"
@@ -14,7 +14,7 @@ Fill in this form to discuss your requests:
   marginheight="0"
   marginwidth="0"
   title="Biblio Feature Request">
-</iframe>
+</iframe>](https://tally.so/embed/n0QGxZ?alignLeft=1&hideTitle=1&transparentBackground=1)
 
 # Want to create an issue?
 [Read how here](https://github.com/ugent-library/biblio-backend/wiki/Provide-feedback-on-testing)
