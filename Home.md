@@ -23,6 +23,8 @@ Their bibliography gets reviewed and curated by librarian experts, to make sure 
 
 ## Biblio Product – Evolution
 
+Page | Description
+-- | --
 **Features** | What can Biblio do [to be created]
 **What's new** | Recent evolutions [to be created]
 **Roadmap** | Upcoming features [to be created]
@@ -33,6 +35,8 @@ Their bibliography gets reviewed and curated by librarian experts, to make sure 
 
 ## Building Biblio – Development Documentation
 
+Page | Description
+-- | --
 **Team** | Documents related to team structure [to be created]
 **Onboarding** | Documents related to new developer onboarding [to be created]
 **Architecture** | Documents related to software architecture [to be linked]
