@@ -20,7 +20,7 @@
 # [Development](https://github.com/ugent-library/biblio-backend/wiki/Development)
 <details>
 <summary>
-## Setup
+Setup
 </summary>
 
 * [Setup Temporal server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Temporal-server)
