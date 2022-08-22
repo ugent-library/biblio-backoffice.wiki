@@ -18,7 +18,10 @@
 ### [Dataset examples](https://github.com/ugent-library/biblio-backend/wiki/Dataset-examples)
 
 # [Development](https://github.com/ugent-library/biblio-backend/wiki/Development)
-<details><summary>Setup</summary>
+<details>
+<summary>
+## Setup
+</summary>
 
 * [Setup Temporal server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Temporal-server)
 * [Setup Nomad](https://github.com/ugent-library/biblio-backend/wiki/Setup-Nomad)
