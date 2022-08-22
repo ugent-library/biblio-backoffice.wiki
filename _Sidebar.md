@@ -17,9 +17,7 @@
 ### [Validation rules](https://github.com/ugent-library/biblio-backend/wiki/Dataset:-validation-rules)
 ### [Dataset examples](https://github.com/ugent-library/biblio-backend/wiki/Dataset-examples)
 
-## Development
+## [Development](https://github.com/ugent-library/biblio-backend/wiki/Development)
 ### [Setup Temporal server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Temporal-server)
-
 ### [Setup Nomad](https://github.com/ugent-library/biblio-backend/wiki/Setup-Nomad)
-
 ### [Setup Imagor server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Imagor-server)
