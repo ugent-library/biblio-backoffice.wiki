@@ -26,12 +26,12 @@ Their bibliography gets reviewed and curated by librarian experts, to make sure 
 Page | Description
 -- | --
 **[Features](https://github.com/ugent-library/biblio-backend/wiki/Existing-features)** | What can Biblio do [under construction]
-**What's new** | Release notes [to be created]
-**[Roadmap](https://github.com/ugent-library/biblio-backend/wiki/Roadmap)** | Upcoming features [to be created]
-**Feedback** | Give feedback on Biblio [to be created]
+**[What's new](https://github.com/ugent-library/biblio-backend/releases)** | Latest releases [under construction]
+**[Roadmap](https://github.com/ugent-library/biblio-backend/wiki/Roadmap)** | Upcoming features
+**[Feedback](https://github.com/ugent-library/biblio-backend/wiki/Give-feedback-or-make-a-feature-request)** | Give feedback on Biblio
 **[Testing](https://github.com/ugent-library/biblio-backend/wiki/Testing)** | Test rounds of Biblio [to be created]
 **Integrations** | [to be created]
-**API** | [to be linked]
+**API** | [to be created]
 
 ## Building Biblio – Development Documentation
 
@@ -42,4 +42,4 @@ Page | Description
 **Architecture** | Documents related to software architecture [to be linked]
 **Design Docs** | Documents related to engineering design documents [to be created]
 **Release and Deployment** | Documents related to release and deployment [to be linked]
-**Validation** | Validation rules for publications and datasets
+**[Validation](https://github.com/ugent-library/biblio-backend/wiki/Validation-rules-for-publications-and-datasets)** | Validation rules for publications and datasets
