@@ -1,5 +1,7 @@
 # Home
-_**Biblio Research Space AKA Biblio Back-end:** An academic bibliography for publications and datasets, and an institutional repository for publications._
+
+## Biblio Research Space AKA Biblio Back-end
+_An academic bibliography for publications and datasets, and an institutional repository for publications._
 
 **Biblio contains 200 years of publications and datasets by Ghent University researchers. Biblio allows UGent researchers to add, publish and share their UGent publications.**
 
