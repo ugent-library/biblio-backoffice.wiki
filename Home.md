@@ -4,7 +4,7 @@ _An academic bibliography for publications and datasets, and an institutional re
 1. [What is Biblio?](https://github.com/ugent-library/biblio-backend/wiki#what-is-biblio)
 2. [Biblio Product – Evolution](https://github.com/ugent-library/biblio-backend/wiki#biblio-product--evolution)
 3. [Building Biblio – Development Documentation](https://github.com/ugent-library/biblio-backend/wiki#building-biblio--development-documentation)
-4. [Reuse of Biblio Metadata](https://github.com/ugent-library/biblio-backend/wiki#building-biblio--development-documentation)
+4. [Reuse of Biblio Metadata](https://github.com/ugent-library/biblio-backend/wiki#reuse-of-biblio-metadata)
 
 ## What is Biblio?
 
