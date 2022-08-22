@@ -19,11 +19,9 @@
 
 # [Development](https://github.com/ugent-library/biblio-backend/wiki/Development)
 <details><summary>Setup</summary>
-  <p>
 
-    * [Setup Temporal server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Temporal-server)
-    * [Setup Nomad](https://github.com/ugent-library/biblio-backend/wiki/Setup-Nomad)
-    * [Setup Imagor server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Imagor-server)
+* [Setup Temporal server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Temporal-server)
+* [Setup Nomad](https://github.com/ugent-library/biblio-backend/wiki/Setup-Nomad)
+* [Setup Imagor server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Imagor-server)
 
-  </p>
 </details>
