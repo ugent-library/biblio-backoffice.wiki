@@ -12,3 +12,7 @@
 
 * [Testers round 1](https://github.com/ugent-library/biblio-backend/wiki/Datasets---Testers---round-1) – completed
 * [Testers round 2](https://github.com/ugent-library/biblio-backend/wiki/Datasets-Testers---round-2) – completed
+
+# Examples for testing
+
+* [Datasets](https://github.com/ugent-library/biblio-backend/wiki/Dataset-examples)
