@@ -46,10 +46,12 @@ Validation
 
 ### [Dataset examples](https://github.com/ugent-library/biblio-backend/wiki/Dataset-examples)
 
-# [Development](https://github.com/ugent-library/biblio-backend/wiki/Development)
+# Development
 <details>
 <summary>
-Setup
+
+## [Onboarding](https://github.com/ugent-library/biblio-backend/wiki/Development)
+
 </summary>
 
 * [Setup Temporal server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Temporal-server)
