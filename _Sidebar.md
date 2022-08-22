@@ -1,7 +1,7 @@
 # Home
 [What is Biblio?](https://github.com/ugent-library/biblio-backend/wiki#what-is-biblio)
 
-## Product evolution
+## Biblio Product – Evolution
 * [Features](https://github.com/ugent-library/biblio-backend/wiki/Existing-features)
 * [What's new](https://github.com/ugent-library/biblio-backend/releases)
 * [Roadmap](https://github.com/ugent-library/biblio-backend/wiki/Roadmap)
