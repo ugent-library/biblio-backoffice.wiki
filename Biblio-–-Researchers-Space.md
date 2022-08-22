@@ -12,6 +12,18 @@ Their bibliography gets reviewed and curated by librarian experts, to make sure 
 - Biblio allows researchers to get a better picture of their curriculum vitae, and reuse the data in other platforms.
 
 ## Content of this wiki
-- Upcoming features
-- Development documentation
-- Testing
+
+Product page | Description
+-- | --
+Roadmap | Upcoming features [to be created]
+Integrations | [to be created]
+API | [to be linked]
+
+Building page | Description
+-- | --
+Team | Documents related to team structure [to be created]
+Onboarding | Documents related to new developer onboarding [to be created]
+Architecture | Documents related to software architecture [to be linked]
+Design Docs | Documents related to engineering design documents [to be created]
+Release and Deployment | Documents related to release and deployment [to be linked]
+Testing | [to be linked]
