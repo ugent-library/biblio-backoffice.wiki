@@ -27,9 +27,9 @@ Page | Description
 -- | --
 **Features** | What can Biblio do [to be created]
 **What's new** | Recent evolutions [to be created]
-**Roadmap** | Upcoming features [to be created]
+**[Roadmap](https://github.com/ugent-library/biblio-backend/wiki/Roadmap)** | Upcoming features [to be created]
 **Feedback** | Give feedback on Biblio [to be created]
-**Testing** | Test rounds of Biblio [to be created]
+**[Testing](https://github.com/ugent-library/biblio-backend/wiki/Testing)** | Test rounds of Biblio [to be created]
 **Integrations** | [to be created]
 **API** | [to be linked]
 
