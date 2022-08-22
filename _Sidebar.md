@@ -7,17 +7,21 @@
 <summary>
 Testing
 </summary>
-[Testers round 1](https://github.com/ugent-library/biblio-backend/wiki/Testers-round-1)
-[Testers round 2](https://github.com/ugent-library/biblio-backend/wiki/Testers-round-2)
+
+* [Testers round 1](https://github.com/ugent-library/biblio-backend/wiki/Testers-round-1)
+* [Testers round 2](https://github.com/ugent-library/biblio-backend/wiki/Testers-round-2)
+
 </details>
 
 <details>
 <summary>
 Validation
 </summary>
+
 ### [Validation rules Book - Publication details](https://github.com/ugent-library/biblio-backend/wiki/Book-:-Publication-details:-validation-rules)
 ### [Validation rules Book - Additional info](https://github.com/ugent-library/biblio-backend/wiki/Book-:-Additional-information:-validation-rules)
 ### [Validation rules Full text](https://github.com/ugent-library/biblio-backend/wiki/Publication-:-full-text-:-validation-rules)
+
 </details>
 
 ## [Biblio for datasets](https://github.com/ugent-library/biblio-backend/wiki/Biblio-for-datasets)
@@ -25,15 +29,19 @@ Validation
 <summary>
 Testing
 </summary>
-[Testers round 1](https://github.com/ugent-library/biblio-backend/wiki/Datasets---Testers---round-1)
-[Testers round 2](https://github.com/ugent-library/biblio-backend/wiki/Datasets-Testers---round-2)
+
+* [Testers round 1](https://github.com/ugent-library/biblio-backend/wiki/Datasets---Testers---round-1)
+* [Testers round 2](https://github.com/ugent-library/biblio-backend/wiki/Datasets-Testers---round-2)
+
 </details>
 
 <details>
 <summary>
 Validation
 </summary>
+
 ### [Validation rules](https://github.com/ugent-library/biblio-backend/wiki/Dataset:-validation-rules)
+
 </details>
 
 ### [Dataset examples](https://github.com/ugent-library/biblio-backend/wiki/Dataset-examples)
