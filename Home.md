@@ -1,9 +1,9 @@
 # Biblio Academic Bibliography – Research Space _AKA Biblio Back-end_
 _An academic bibliography for publications and datasets, and an institutional repository for publications._
 
-1. What is Biblio?
-2. Biblio Product – Evolution
-3. Building Biblio – Development Documentation
+1. [What is Biblio?](https://github.com/ugent-library/biblio-backend/wiki#what-is-biblio)
+2. [Biblio Product – Evolution](https://github.com/ugent-library/biblio-backend/wiki#biblio-product--evolution)
+3. [Building Biblio – Development Documentation](https://github.com/ugent-library/biblio-backend/wiki#building-biblio--development-documentation)
 
 ## What is Biblio?
 
