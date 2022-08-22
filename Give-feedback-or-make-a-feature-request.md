@@ -5,4 +5,4 @@ We'd love to hear from you to make sure we build the right things! **Before you 
 ### **[Fill in this form to discuss your feature requests](https://tally.so/r/n0QGxZ)**.
 
 # Want to create an issue?
-[Read how here](https://github.com/ugent-library/biblio-backend/wiki/Provide-feedback-on-testing)
+Read [how to create an issue on GitHub](https://github.com/ugent-library/biblio-backend/wiki/Provide-feedback-on-testing) directly.
