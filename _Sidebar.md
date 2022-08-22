@@ -1,41 +1,14 @@
 # Home
-### [Roadmap](https://github.com/ugent-library/biblio-backend/wiki/Roadmap)
+[What is Biblio?](https://github.com/ugent-library/biblio-backend/wiki#what-is-biblio)
 
-## [Biblio for publications](https://github.com/ugent-library/biblio-backend/wiki/Biblio-for-publications)
-### [How to provide feedback](https://github.com/ugent-library/biblio-backend/wiki/Provide-feedback-on-testing)
-<details>
-<summary>
-Testing
-</summary>
+## Product evolution
+* [Features](https://github.com/ugent-library/biblio-backend/wiki/Existing-features)
+* [What's new](https://github.com/ugent-library/biblio-backend/releases)
+* [Roadmap](https://github.com/ugent-library/biblio-backend/wiki/Roadmap)
+* [Feedback and requests](https://github.com/ugent-library/biblio-backend/wiki/Give-feedback-or-make-a-feature-request)
+* [Testing](https://github.com/ugent-library/biblio-backend/wiki/Testing)
 
-* [Testers round 1](https://github.com/ugent-library/biblio-backend/wiki/Testers-round-1)
-* [Testers round 2](https://github.com/ugent-library/biblio-backend/wiki/Testers-round-2)
-
-</details>
-
-<details>
-<summary>
-Validation
-</summary>
-
-### [Validation rules Book - Publication details](https://github.com/ugent-library/biblio-backend/wiki/Book-:-Publication-details:-validation-rules)
-### [Validation rules Book - Additional info](https://github.com/ugent-library/biblio-backend/wiki/Book-:-Additional-information:-validation-rules)
-### [Validation rules Full text](https://github.com/ugent-library/biblio-backend/wiki/Publication-:-full-text-:-validation-rules)
-
-</details>
-
-## [Biblio for datasets](https://github.com/ugent-library/biblio-backend/wiki/Biblio-for-datasets)
-<details>
-<summary>
-Testing
-</summary>
-
-* [Testers round 1](https://github.com/ugent-library/biblio-backend/wiki/Datasets---Testers---round-1)
-* [Testers round 2](https://github.com/ugent-library/biblio-backend/wiki/Datasets-Testers---round-2)
-
-</details>
-
-# Development
+# Building Biblio – Development Documentation
 <details>
 <summary><a href="https://github.com/ugent-library/biblio-backend/wiki/Onboarding">Onboarding</a></summary>
 
