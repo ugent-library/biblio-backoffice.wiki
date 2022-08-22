@@ -37,9 +37,9 @@ Page | Description
 
 Page | Description
 -- | --
+**[Validation rules](https://github.com/ugent-library/biblio-backend/wiki/Validation-rules-for-publications-and-datasets)** | Validation rules for publications and datasets
 <!-- **Team** | Documents related to team structure [to be created] -->
 <!-- **Onboarding** | Documents related to new developer onboarding [to be created] -->
 <!-- **Architecture** | Documents related to software architecture [to be linked] -->
 <!-- **Design Docs** | Documents related to engineering design documents [to be created] -->
 <!-- **Release and Deployment** | Documents related to release and deployment [to be linked] -->
-**[Validation rules](https://github.com/ugent-library/biblio-backend/wiki/Validation-rules-for-publications-and-datasets)** | Validation rules for publications and datasets
