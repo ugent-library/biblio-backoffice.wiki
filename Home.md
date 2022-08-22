@@ -4,14 +4,15 @@ _An academic bibliography for publications and datasets, and an institutional re
 1. [What is Biblio?](https://github.com/ugent-library/biblio-backend/wiki#what-is-biblio)
 2. [Biblio Product – Evolution](https://github.com/ugent-library/biblio-backend/wiki#biblio-product--evolution)
 3. [Building Biblio – Development Documentation](https://github.com/ugent-library/biblio-backend/wiki#building-biblio--development-documentation)
+4. [Reuse of Biblio Metadata](https://github.com/ugent-library/biblio-backend/wiki#building-biblio--development-documentation)
 
 ## What is Biblio?
 
-**Biblio contains 200 years of publications and datasets by Ghent University researchers. Biblio allows UGent researchers to add, publish and share their UGent publications.**
+**[Biblio](https://biblio.ugent.be) contains 200 years of publications and datasets by Ghent University researchers. Biblio allows UGent researchers to add, publish and share their UGent publications.**
 
 Their bibliography gets reviewed and curated by librarian experts, to make sure the bibliography gets the highest possible quality.
-- **Find & Promote Research** – 
-  Multiple platforms and research engines see Biblio as the highest quality bibliography for UGent research.
+- **Increased visibility** – 
+  Multiple platforms and research engines see Biblio as the highest quality bibliography for UGent research. The Biblio expert team [actively supports visibility](https://researchtips.ugent.be/en/tips/00002076/).
   - The research will be easily found and spread though an array of search engines.
   - The research will be picked up and promoted throughout different platforms such as Google Books and Altmetric.
 - **Grants** – 
@@ -20,6 +21,8 @@ Their bibliography gets reviewed and curated by librarian experts, to make sure 
   Biblio allows people to share expertise and connect to relevant peers.
 - **Curriculum Vitae** –
   Biblio allows researchers to get a better picture of their UGent research contributions, and reuse the data in other platforms.
+
+Find out [more about what Biblio is](https://onderzoektips.ugent.be/en/tips/00001825/) and Biblio works via the [scheduled demo's [NL and EN]](https://www.ugent.be/intranet/nl/op-het-werk/bibliotheek/biblio/demo-biblio.htm)
 
 ## Biblio Product – Evolution
 
@@ -44,3 +47,7 @@ Page | Description
 <!-- **Architecture** | Documents related to software architecture [to be linked] -->
 <!-- **Design Docs** | Documents related to engineering design documents [to be created] -->
 <!-- **Release and Deployment** | Documents related to release and deployment [to be linked] -->
+
+## Reuse of Biblio Metadata
+
+Look into our [API](https://biblio.ugent.be/doc/api).
