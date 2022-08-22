@@ -23,23 +23,19 @@ Their bibliography gets reviewed and curated by librarian experts, to make sure 
 
 ## Biblio Product – Evolution
 
-Product page | Description
--- | --
-Features | What can Biblio do [to be created]
-What's new | Recent evolutions [to be created]
-Roadmap | Upcoming features [to be created]
-Feedback | Give feedback on Biblio [to be created]
-Testing | Test rounds of Biblio [to be created]
-Integrations | [to be created]
-API | [to be linked]
+**Features** | What can Biblio do [to be created]
+**What's new** | Recent evolutions [to be created]
+**Roadmap** | Upcoming features [to be created]
+**Feedback** | Give feedback on Biblio [to be created]
+**Testing** | Test rounds of Biblio [to be created]
+**Integrations** | [to be created]
+**API** | [to be linked]
 
 ## Building Biblio – Development Documentation
 
-Building page | Description
--- | --
-Team | Documents related to team structure [to be created]
-Onboarding | Documents related to new developer onboarding [to be created]
-Architecture | Documents related to software architecture [to be linked]
-Design Docs | Documents related to engineering design documents [to be created]
-Release and Deployment | Documents related to release and deployment [to be linked]
-Validation | Validation rules for publications and datasets
+**Team** | Documents related to team structure [to be created]
+**Onboarding** | Documents related to new developer onboarding [to be created]
+**Architecture** | Documents related to software architecture [to be linked]
+**Design Docs** | Documents related to engineering design documents [to be created]
+**Release and Deployment** | Documents related to release and deployment [to be linked]
+**Validation** | Validation rules for publications and datasets
