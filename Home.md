@@ -16,6 +16,7 @@ Their bibliography gets reviewed and curated by librarian experts, to make sure 
 Product page | Description
 -- | --
 Roadmap | Upcoming features [to be created]
+Testing & Feedback | How to test and give feedback [to be created]
 Integrations | [to be created]
 API | [to be linked]
 
