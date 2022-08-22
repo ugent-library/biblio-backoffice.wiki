@@ -25,8 +25,8 @@ Their bibliography gets reviewed and curated by librarian experts, to make sure 
 
 Page | Description
 -- | --
-**Features** | What can Biblio do [to be created]
-**What's new** | Recent evolutions [to be created]
+**[Features](https://github.com/ugent-library/biblio-backend/wiki/Existing-features)** | What can Biblio do [under construction]
+**What's new** | Release notes [to be created]
 **[Roadmap](https://github.com/ugent-library/biblio-backend/wiki/Roadmap)** | Upcoming features [to be created]
 **Feedback** | Give feedback on Biblio [to be created]
 **[Testing](https://github.com/ugent-library/biblio-backend/wiki/Testing)** | Test rounds of Biblio [to be created]
