@@ -1,17 +1,22 @@
 # Biblio Roadmap
 
 ## Infrastructure and Design Overhaul November 2022
+### For Knowledge Institutions
 
 Feature | | Category | Status |
 -- | -- | -- | -- |
-**💾 _Snapshot_ database** | _Creating a minimal database for publications and datasets_ | Development architecture | `DONE (BETA)` |
-**🏗 Nomad** | _Makes running different environments and roll out features for different audiences possible_ | Development architecture | `In Development` |
-**🏗 Temporal workflow engine** | _Makes long-lasting tasks possible in the background and visible to anyone using Biblio_ | Development architecture | `In Development` |
-**🤝 Reaching feature parity for researchers** | _Make sure that the functionalities in the old interface are possible in the new interface_ | Redesign Biblio interface| `In Test for Feedback` |
+**💾 _Snapshot_ database** | _Creating a minimal database for publications and datasets._ | Development architecture | `DONE (BETA)` |
+**🏗 Nomad** | _Makes running different environments and roll out features for different audiences possible._ | Development architecture | `In Development` |
+**🏗 Temporal workflow engine** | _Makes long-lasting tasks possible in the background, so you an leave the page without worrying and visible to anyone using Biblio._ | Development architecture | `In Development` |
+**🤝 Reaching feature parity for researchers** | _Make sure that the functionalities in the old interface are possible in the new interface for researchers._ | Redesign Biblio interface| `In Test for Feedback` |
 **📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | `In Design` |
-**✍️ Adding authors and editors** | _Restructure the way editors and authors are added_ | Publication and dataset details | `In Design` |
-**🕵️ Reaching feature parity for reviewers** | _Make sure that the functionalities in the old interface are possible in the new interface_ | Redesign Biblio interface| |
-**🖼 First version for data curation** | _Make sure information can be consumed_ | Redesign Biblio interface | |
+**✍️ Adding authors and editors** | _Restructure the way editors and authors are added, in a more transparent way._ | Publication and dataset details | `In Design` |
+
+### For Librarians
+Feature | | Category | Status |
+-- | -- | -- | -- |
+**🕵️ Reaching feature parity for reviewers** | _Make sure reviewers can accomplish the same job in the new interface._ | Redesign Biblio interface| |
+**🖼 First version for data curation** | _Make sure data curators are supported in their job._ | Redesign Biblio interface | |
 
 
 ## Further developments
