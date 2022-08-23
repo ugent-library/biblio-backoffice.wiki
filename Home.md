@@ -32,7 +32,7 @@ Page | Description
 **[What's new](https://github.com/ugent-library/biblio-backend/releases)** | Latest releases [under construction]
 **[Roadmap](https://github.com/ugent-library/biblio-backend/wiki/Roadmap)** | Upcoming features
 **[Feedback](https://github.com/ugent-library/biblio-backend/wiki/Give-feedback-or-make-a-feature-request)** | Give feedback on Biblio
-**[Testing](https://github.com/ugent-library/biblio-backend/wiki/Testing)** | Test rounds of Biblio [to be created]
+**[Testing](https://github.com/ugent-library/biblio-backend/wiki/Testing)** | Test rounds of Biblio
 <!-- **Integrations** | _[to be created]_ -->
 <!-- **API** | _[to be created]_ -->
 
