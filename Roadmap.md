@@ -1,6 +1,6 @@
 # Biblio Roadmap
 
-## Infrastructure Overhaul November 2022
+## Infrastructure and Design Overhaul November 2022
 
 Feature | | Category | Status |
 -- | -- | -- | -- |
