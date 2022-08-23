@@ -8,7 +8,7 @@ _An academic bibliography for publications and datasets, and an institutional re
 
 ## What is Biblio?
 
-**[Biblio](https://biblio.ugent.be) contains 200 years of publications and datasets by Ghent University researchers. Biblio allows UGent researchers to add, publish and share their UGent publications.**
+**[Biblio](https://biblio.ugent.be){:target="_blank"} contains 200 years of publications and datasets by Ghent University researchers. Biblio allows UGent researchers to add, publish and share their UGent publications.**
 
 Their bibliography gets reviewed and curated by librarian experts, to make sure the bibliography gets the highest possible quality.
 - **Increased visibility** – 
