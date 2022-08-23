@@ -8,6 +8,7 @@ Feature | | Category | Status |
 **🏗 Nomad** | _Makes running different environments and roll out features for different audiences possible_ | Development architecture | In Development |
 **🏗 Temporal workflow engine** | _Makes long-lasting tasks possible in the background and visible to anyone using Biblio_ | Development architecture | In Development |
 **🤝 Reaching feature parity for researchers** | _Make sure that the functionalities in the old interface are possible in the new interface_ | Redesign Biblio interface| In Test for Feedback|
+**📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | In Design |
 **✍️ Adding authors and editors** | _Restructure the way editors and authors are added_ | Publication and dataset details | In Design |
 **🕵️ Reaching feature parity for reviewers** | _Make sure that the functionalities in the old interface are possible in the new interface_ | Redesign Biblio interface| |
 **🖼 First version for data curation** | _Make sure information can be consumed_ | Redesign Biblio interface | |
