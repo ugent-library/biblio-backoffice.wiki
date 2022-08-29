@@ -16,3 +16,4 @@
 # Examples for testing
 
 * [Datasets](https://github.com/ugent-library/biblio-backend/wiki/Dataset-examples)
+* [Publications](https://github.com/ugent-library/biblio-backend/wiki/BibTeX-files-examples)
