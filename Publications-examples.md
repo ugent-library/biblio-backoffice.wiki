@@ -14,3 +14,5 @@ TODO
 
 * [First example: scopus.bib.example_1.txt](https://github.com/ugent-library/biblio-backend/files/9446077/scopus.bib.example_1.txt)
 * [Second example: scopus.bib.example_2.txt](https://github.com/ugent-library/biblio-backend/files/9446079/scopus.bib.example_2.txt)
+
+Or you can convert DOIs to BibTeX: https://www.bibtex.com/c/doi-to-bibtex-converter
