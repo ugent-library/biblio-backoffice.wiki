@@ -8,6 +8,7 @@
 * [Setup Nomad](https://github.com/ugent-library/biblio-backend/wiki/Setup-Nomad)
 * [Setup Imagor server](https://github.com/ugent-library/biblio-backend/wiki/Setup-Imagor-server)
 
-## Development tools
+## gRPC communication
 
 * [Setup protoc](https://github.com/ugent-library/biblio-backend/wiki/Setup-Protoc)
+* [Setup TLS](https://github.com/ugent-library/biblio-backend/wiki/Setup-TLS)
