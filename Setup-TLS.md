@@ -6,7 +6,10 @@ TLS or [Transport Layer Security](https://nl.wikipedia.org/wiki/Transport_Layer_
 
 The connection is secured using server-side TLS instead of mTLS (mutual TLS). This is okay for a CLI client since multiple clients can be installed and connect with the server. TLS is used to assure the integrity of the messages on both ends of the connection, as well as blocking eavesdropping.
 
-More info: https://dev.to/techschoolguru/how-to-secure-grpc-connection-with-ssl-tls-in-go-4ph
+More info:
+https://dev.to/techschoolguru/how-to-secure-grpc-connection-with-ssl-tls-in-go-4ph  
+https://github.com/grpc/grpc-go/tree/master/examples/features/encryption  
+https://youngkin.github.io/post/gohttpsclientserver/  
 
 Running the biblio API server with TLS enabled:
 
