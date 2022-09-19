@@ -16,6 +16,8 @@ Feature | | Category | Status |
 
 ### For Researchers
 
+`Status: Building, testing and adapting`
+
 Feature | | Category | Status |
 -- | -- | -- | -- |
 **🤝 Reaching feature parity for researchers** | _Make sure that the functionalities in the old interface are possible in the new interface for researchers._ | Redesign Biblio interface| `In Test for Feedback` |
@@ -23,6 +25,9 @@ Feature | | Category | Status |
 **✍️ Adding authors and editors** | _Restructure the way editors and authors are added, in a more transparent way._ | Publication and dataset details | `In Design` |
 
 ### For Librarians
+
+`Status: Building, testing and adapting`
+
 Feature | | Category | Status |
 -- | -- | -- | -- |
 **🕵️ Reaching feature parity for reviewers** | _Make sure reviewers can accomplish the same job in the new interface._ | Redesign Biblio interface| |
