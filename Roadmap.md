@@ -1,13 +1,23 @@
 # Biblio Roadmap
 
 ## Infrastructure and Design Overhaul November 2022
-### For Knowledge Institutions
+
+We are going for _feature parity_ in November 2022 – which means what was possible in the original Biblio is possible too in the new Biblio interface. It might not work in the same way, but you'll be able to accomplish what you did before.
+
+### Architecture
+
+**The invisible parts that make all the visible parts possible**. We're restructuring the architecture in a sustainable way, to be able to adapt better to our audiences in the future.
 
 Feature | | Category | Status |
 -- | -- | -- | -- |
 **💾 _Snapshot_ database** | _Creating a minimal database for publications and datasets._ | Development architecture | `DONE (BETA)` |
-**🏗 Nomad** | _Makes running different environments and roll out features for different audiences possible._ | Development architecture | `In Development` |
+**🏗 Nomad** | _Makes running different environments and roll out features for different audiences possible._ | Development architecture | `Set up, in learning phase` |
 **🏗 Temporal workflow engine** | _Makes long-lasting tasks possible in the background, so you an leave the page without worrying and visible to anyone using Biblio._ | Development architecture | `In Development` |
+
+### For Researchers
+
+Feature | | Category | Status |
+-- | -- | -- | -- |
 **🤝 Reaching feature parity for researchers** | _Make sure that the functionalities in the old interface are possible in the new interface for researchers._ | Redesign Biblio interface| `In Test for Feedback` |
 **📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | `In Design` |
 **✍️ Adding authors and editors** | _Restructure the way editors and authors are added, in a more transparent way._ | Publication and dataset details | `In Design` |
