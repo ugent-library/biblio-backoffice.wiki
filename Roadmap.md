@@ -32,6 +32,8 @@ Feature | | Category | Status | Audience |
 **🦮 Accessibility strategy** | _Make sure where we need to improve, and plan for the future._ | Accessibility | `Analysis` | `Everyone` |
 **💬 Improve communication** | _"You don't have to sound smart, you have to make them feel smart". Make copy more accessible, and the steps more manageable._ | Accessibility | `Progress` | `Researchers` |
 
+[View everything we've already done](https://github.com/orgs/ugent-library/projects/2/views/6).
+
 ## Further developments
 
 _Starting after November, we'll focus on continuous development. This means changes will not have a big launch, but rather implemented and shared whenever they are ready._
