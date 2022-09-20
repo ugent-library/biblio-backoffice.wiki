@@ -14,25 +14,16 @@ Feature | | Category | Status |
 **🏗 Nomad** | _Makes running different environments and roll out features for different audiences possible._ | Development architecture | `Set up, in learning phase` |
 **🏗 Temporal workflow engine** | _Makes long-lasting tasks possible in the background, so you an leave the page without worrying and visible to anyone using Biblio._ | Development architecture | `In Development` |
 
-### For Researchers
-
+### Features
+**🤝 Reaching feature parity for researchers & librarians 🤝**
 `Status: Building, testing and adapting`
 
-Feature | | Category | Status |
--- | -- | -- | -- |
-**🤝 Reaching feature parity for researchers** | _Make sure that the functionalities in the old interface are possible in the new interface for researchers._ | Redesign Biblio interface| `In Test for Feedback` |
-**📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | `In Design` |
-**✍️ Adding authors and editors** | _Restructure the way editors and authors are added, in a more transparent way._ | Publication and dataset details | `In Design` |
-
-### For Librarians
-
-`Status: Building, testing and adapting`
-
-Feature | | Category | Status |
--- | -- | -- | -- |
-**🕵️ Reaching feature parity for reviewers** | _Make sure reviewers can accomplish the same job in the new interface._ | Redesign Biblio interface| |
-**🖼 First version for data curation** | _Make sure data curators are supported in their job._ | Redesign Biblio interface | |
-
+Feature | | Category | Status | Audience |
+-- | -- | -- | -- | -- |
+**📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | `In Design` | `For everyone` |
+**✍️ Adding authors and editors** | _Restructure the way editors and authors are added, in a more transparent way._ | Publication and dataset details | `In Design` | `For everyone` |
+**🖼 First version for data curation** | _Make sure data curators are supported in their job._ | Redesign Biblio interface | | `Librarians: curators` |
+**🧪 Testing** | _Testing for the involved librarians during the month of October and November_ | Quality assurance | `In Design` | `Librarians` |
 
 ## Further developments
 
