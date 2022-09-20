@@ -13,20 +13,24 @@ Feature | | Category | Status |
 **💾 _Snapshot_ database** | _Creating a minimal database for publications and datasets._ | Development architecture | `DONE(BETA)` |
 **🏗 Nomad** | _Makes running different environments and roll out features for different audiences possible._ | Development architecture | `Learning` |
 **🏗 Temporal workflow engine** | _Makes long-lasting tasks possible in the background, so you an leave the page without worrying and visible to anyone using Biblio._ | Development architecture | `Development` |
-**🏗 GRPC API and remote client** | _In the long, this interface will enable people (internal in the first place, external in the second place) to use, improve and reuse the data inside Biblio._ | Development architecture | `Development` |
+**💻 GRPC API and remote client** | _In the long, this interface will enable people (internal in the first place, external in the second place) to use, improve and reuse the data inside Biblio._ | Development architecture | `Development` |
 
 ### Features `Status: Building, testing and adapting`
 **🤝 Reaching feature parity for researchers & librarians 🤝**
 
 Feature | | Category | Status | Audience |
 -- | -- | -- | -- | -- |
-**📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | `In Design` | `Everyone` |
-**✍️ Adding authors and editors** | _Restructure the way editors and authors are added, in a more transparent way._ | Publication and dataset details | `In Design` | `Everyone` |
+**📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | `Design` | `Everyone` |
+**💬 Setting up communication flow** | _Allow for primary communication between researchers and librarians with statuses & message fields._ | Communication | `Design` | `Everyone` |
+**✍️ Adding authors and editors** | _Restructure the way editors and authors are added, in a more transparent way._ | Publication and dataset details | `Design` | `Everyone` |
+**☕️ Filter & Sort** | _Enable librarians (and researchers) to filter and sort in Biblio in various ways so they can do their work accordingly._ | Overview | `Development` | `Librarians` |
+**🔭 Overview** | _Give librarians a way to get overview on all the records to be reviewed & curated, so they can do their work accordingly._ | Overview | `Development` | `Librarians` |
+**📤 Export** | _Enable librarians to export data._ | Overview | `Development` | `Librarians` |
 **🖼 First version for data curation** | _Make sure data curators are supported in their job._ | Redesign Biblio interface | `Development` | `Librarians` |
 **🧪 Testing** | _Testing for the involved librarians during the month of October and November_ | Quality assurance | `Design` | `Librarians` |
 **🪲 Bug fixing** | _Hunting for bugs & UX crashes_ | Quality assurance | `Progress` | `Everyone` |
 **🦮 Accessibility strategy** | _Make sure where we need to improve, and plan for the future._ | Accessibility | `Analysis` | `Everyone` |
-**💬 Improve copy** | _"You don't have to sound smart, you have to make them feel smart". Make copy more accessible._ | Accessibility | `Progress` | `Researchers` |
+**💬 Improve communication** | _"You don't have to sound smart, you have to make them feel smart". Make copy more accessible, and the steps more manageable._ | Accessibility | `Progress` | `Researchers` |
 
 ## Further developments
 
