@@ -10,9 +10,9 @@ We are going for _feature parity_ in November 2022 – which means what was poss
 
 Feature | | Category | Status |
 -- | -- | -- | -- |
-**💾 _Snapshot_ database** | _Creating a minimal database for publications and datasets._ | Development architecture | `DONE (BETA)` |
-**🏗 Nomad** | _Makes running different environments and roll out features for different audiences possible._ | Development architecture | `Set up, in learning phase` |
-**🏗 Temporal workflow engine** | _Makes long-lasting tasks possible in the background, so you an leave the page without worrying and visible to anyone using Biblio._ | Development architecture | `In Development` |
+**💾 _Snapshot_ database** | _Creating a minimal database for publications and datasets._ | Development architecture | `DONE(BETA)` |
+**🏗 Nomad** | _Makes running different environments and roll out features for different audiences possible._ | Development architecture | `Learning` |
+**🏗 Temporal workflow engine** | _Makes long-lasting tasks possible in the background, so you an leave the page without worrying and visible to anyone using Biblio._ | Development architecture | `Development` |
 
 ### Features
 **🤝 Reaching feature parity for researchers & librarians 🤝**
@@ -20,12 +20,12 @@ Feature | | Category | Status |
 
 Feature | | Category | Status | Audience |
 -- | -- | -- | -- | -- |
-**📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | `In Design` | `For everyone` |
-**✍️ Adding authors and editors** | _Restructure the way editors and authors are added, in a more transparent way._ | Publication and dataset details | `In Design` | `For everyone` |
-**🖼 First version for data curation** | _Make sure data curators are supported in their job._ | Redesign Biblio interface | | `Librarians: curators` |
-**🧪 Testing** | _Testing for the involved librarians during the month of October and November_ | Quality assurance | `In Design` | `Librarians` |
-**🦮 Accessibility strategy** | _Make sure where we need to improve, and plan for the future._ | Accessibility | `In Analysis` | `For everyone` |
-**💬 Improve copy** | _"You don't have to sound smart, you have to make them feel smart". Make copy more accessible._ | Accessibility | `In Progress` | `For researchers` |
+**📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | `In Design` | `Everyone` |
+**✍️ Adding authors and editors** | _Restructure the way editors and authors are added, in a more transparent way._ | Publication and dataset details | `In Design` | `Everyone` |
+**🖼 First version for data curation** | _Make sure data curators are supported in their job._ | Redesign Biblio interface | | `Librarians` |
+**🧪 Testing** | _Testing for the involved librarians during the month of October and November_ | Quality assurance | `Design` | `Librarians` |
+**🦮 Accessibility strategy** | _Make sure where we need to improve, and plan for the future._ | Accessibility | `Analysis` | `Everyone` |
+**💬 Improve copy** | _"You don't have to sound smart, you have to make them feel smart". Make copy more accessible._ | Accessibility | `Progress` | `Researchers` |
 
 ## Further developments
 
