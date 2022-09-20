@@ -13,6 +13,7 @@ Feature | | Category | Status |
 **💾 _Snapshot_ database** | _Creating a minimal database for publications and datasets._ | Development architecture | `DONE(BETA)` |
 **🏗 Nomad** | _Makes running different environments and roll out features for different audiences possible._ | Development architecture | `Learning` |
 **🏗 Temporal workflow engine** | _Makes long-lasting tasks possible in the background, so you an leave the page without worrying and visible to anyone using Biblio._ | Development architecture | `Development` |
+**🏗 GRPC API and remote client** | _In the long, this interface will enable people (internal in the first place, external in the second place) to use, improve and reuse the data inside Biblio._ | Development architecture | `Development` |
 
 ### Features `Status: Building, testing and adapting`
 **🤝 Reaching feature parity for researchers & librarians 🤝**
