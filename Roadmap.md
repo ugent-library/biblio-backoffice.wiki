@@ -4,7 +4,7 @@
 
 We are going for _feature parity_ in November 2022 – which means what was possible in the original Biblio is possible too in the new Biblio interface. It might not work in the same way, but you'll be able to accomplish what you did before.
 
-### Architecture
+### Architecture `Status: In progress`
 
 **The invisible parts that make all the visible parts possible**. We're restructuring the architecture in a sustainable way, to be able to adapt better to our audiences in the future.
 
@@ -14,9 +14,8 @@ Feature | | Category | Status |
 **🏗 Nomad** | _Makes running different environments and roll out features for different audiences possible._ | Development architecture | `Learning` |
 **🏗 Temporal workflow engine** | _Makes long-lasting tasks possible in the background, so you an leave the page without worrying and visible to anyone using Biblio._ | Development architecture | `Development` |
 
-### Features
+### Features `Status: Building, testing and adapting`
 **🤝 Reaching feature parity for researchers & librarians 🤝**
-`Status: Building, testing and adapting`
 
 Feature | | Category | Status | Audience |
 -- | -- | -- | -- | -- |
