@@ -22,7 +22,7 @@ Feature | | Category | Status | Audience |
 -- | -- | -- | -- | -- |
 **📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | `In Design` | `Everyone` |
 **✍️ Adding authors and editors** | _Restructure the way editors and authors are added, in a more transparent way._ | Publication and dataset details | `In Design` | `Everyone` |
-**🖼 First version for data curation** | _Make sure data curators are supported in their job._ | Redesign Biblio interface | | `Librarians` |
+**🖼 First version for data curation** | _Make sure data curators are supported in their job._ | Redesign Biblio interface | `Development` | `Librarians` |
 **🧪 Testing** | _Testing for the involved librarians during the month of October and November_ | Quality assurance | `Design` | `Librarians` |
 **🦮 Accessibility strategy** | _Make sure where we need to improve, and plan for the future._ | Accessibility | `Analysis` | `Everyone` |
 **💬 Improve copy** | _"You don't have to sound smart, you have to make them feel smart". Make copy more accessible._ | Accessibility | `Progress` | `Researchers` |
