@@ -24,6 +24,8 @@ Feature | | Category | Status | Audience |
 **✍️ Adding authors and editors** | _Restructure the way editors and authors are added, in a more transparent way._ | Publication and dataset details | `In Design` | `For everyone` |
 **🖼 First version for data curation** | _Make sure data curators are supported in their job._ | Redesign Biblio interface | | `Librarians: curators` |
 **🧪 Testing** | _Testing for the involved librarians during the month of October and November_ | Quality assurance | `In Design` | `Librarians` |
+**🦮 Accessibility strategy** | _Make sure where we need to improve, and plan for the future._ | Accessibility | `In Analysis` | `For everyone` |
+**💬 Improve copy** | _"You don't have to sound smart, you have to make them feel smart". Make copy more accessible._ | Accessibility | `In Progress` | `For researchers` |
 
 ## Further developments
 
