@@ -24,7 +24,7 @@ Feature | | Category | Status | Audience |
 **💬 Setting up communication flow** | _Allow for primary communication between researchers and librarians with statuses & message fields._ | Communication | `Design` | `Everyone` |
 **✍️ Adding authors and editors** | _Restructure the way editors and authors are added, in a more transparent way._ | Publication and dataset details | `Design` | `Everyone` |
 **☕️ Filter & Sort** | _Enable librarians and researchers to filter and sort in Biblio in various ways so they can do their work accordingly._ | Overview | `Development` | `Everyone` |
-**🔭 Overview** | _Give librarians a way to get overview on all the records to be reviewed & curated, so they can do their work accordingly._ | Overview | `Development` | `Librarians` |
+**🔭 Dashboard** | _Give librarians a way to get overview on all the records to be reviewed & curated, so they can do their work accordingly._ | Overview | `Development` | `Librarians` |
 **📤 Export** | _Enable librarians to export data._ | Overview | `Development` | `Librarians` |
 **🖼 First version for data curation** | _Make sure data curators are supported in their job._ | Redesign Biblio interface | `Development` | `Librarians` |
 **🧪 Testing** | _Testing for the involved librarians during the month of October and November_ | Quality assurance | `Design` | `Librarians` |
