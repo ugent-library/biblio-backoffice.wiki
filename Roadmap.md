@@ -40,6 +40,7 @@ _Starting after November, we'll focus on continuous development. This means chan
 
 Feature | | Category |
 -- | -- | -- |
-**🆔 Use ROR ID for Collaborative research units (SVOs)** | _Use this standardised way to refer to Collaborative research units to be able to integrate with other organisations such as GISMO  | Collaboration and integration
+**🆔 Use ROR ID for Collaborative research units (SVOs)** | _Use this standardised way to refer to Collaborative research units to be able to integrate with other organisations such as GISMO_  | Collaboration and integration
+**💭 Messaging infrastructure ** | _This infrastructure would make features possible such as data exchange through push notifications_  | Collaboration and integration
 **📝 _MutantDB_ database** | _A database thats tracks changes to a publication on a more detailed level._ | Development architecture |
 **🍽 Table view** | _View records in Biblio in a table view next to the list view_ | Development architecture |
