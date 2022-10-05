@@ -40,6 +40,7 @@ _Starting after November, we'll focus on continuous development. This means chan
 
 Feature | | Category |
 -- | -- | -- |
+**🆔 Importing records with other persistent identifiers** | _For example, we need to be able to ingest datasets with other identifiers than we already have, that are industry standard._  | Data ingestion
 **🆔 Use ROR ID for Collaborative research units (SVOs)** | _Use this standardised way to refer to Collaborative research units to be able to integrate with other organisations such as GISMO_  | Collaboration and integration
 **💭 Messaging infrastructure** | _This infrastructure would make features possible such as data exchange through push notifications_  | Collaboration and integration
 **📝 _MutantDB_ database** | _A database thats tracks changes to a publication on a more detailed level._ | Development architecture |
