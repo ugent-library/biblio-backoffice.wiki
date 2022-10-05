@@ -26,7 +26,7 @@ Feature | | Category | Status | Audience |
 **✍️ Adding authors, editors, creators** | _Restructure the way creators, editors and authors are added, in a more transparent way._ | Publication and dataset details | `Development` | `Everyone` |
 **☕️ Filter & Sort** | _Enable librarians and researchers to filter and sort in Biblio in various ways so they can do their work accordingly._ | Overview | `Development` | `Everyone` |
 **🔭 Dashboard** | _Give librarians a way to get overview on all the records to be reviewed & curated, so they can do their work accordingly._ | Overview | `DONE(TESTING)` | `Librarians` |
-**📤 Export** | _Enable librarians to export data._ | Overview | `DONE(BETA)` | `Librarians` |
+**📤 Export** | _Enable librarians to export data._ | Overview | `DONE(TESTING)` | `Librarians` |
 **🖼 First version for data curation** | _Make sure data curators are supported in their job._ | Redesign Biblio interface | `DONE(TESTING)` | `Librarians` |
 **🧪 Testing** | _Testing for the involved librarians during the month of October and November_ | Quality assurance | `Progress` | `Librarians` |
 **🪲 Bug fixing** | _Hunting for bugs & UX crashes_ | Quality assurance | `Progress` | `Everyone` |
