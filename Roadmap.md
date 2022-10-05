@@ -22,7 +22,7 @@ Feature | | Category | Status | Audience |
 -- | -- | -- | -- | -- |
 **📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | `Design` | `Everyone` |
 **💬 Setting up communication flow** | _Allow for primary communication between researchers and librarians with statuses & message fields._ | Communication | `Design` | `Everyone` |
-**✍️ Adding authors, editors, creators ** | _Restructure the way creators, editors and authors are added, in a more transparent way._ | Publication and dataset details | `Design` | `Everyone` |
+**✍️ Adding authors, editors, creators** | _Restructure the way creators, editors and authors are added, in a more transparent way._ | Publication and dataset details | `Design` | `Everyone` |
 **☕️ Filter & Sort** | _Enable librarians and researchers to filter and sort in Biblio in various ways so they can do their work accordingly._ | Overview | `Development` | `Everyone` |
 **🔭 Dashboard** | _Give librarians a way to get overview on all the records to be reviewed & curated, so they can do their work accordingly._ | Overview | `Development` | `Librarians` |
 **📤 Export** | _Enable librarians to export data._ | Overview | `Development` | `Librarians` |
