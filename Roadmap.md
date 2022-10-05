@@ -14,7 +14,7 @@ Feature | | Category | Status |
 **🏗 Nomad** | _Makes running different environments and roll out features for different audiences possible._ | Development architecture | `Learning` |
 **🏗 Temporal workflow engine** | _Makes long-lasting tasks possible in the background, so you an leave the page without worrying and visible to anyone using Biblio._ | Development architecture | `Development` |
 **💻 GRPC API and remote client** | _In the long, this interface will enable people (internal in the first place, external in the second place) to use, improve and reuse the data inside Biblio._ | Development architecture | `Development` |
-**🧼 Data migration** | _We have to migrate the data from the old to the new architecture. Since we have a new interface with some new assumptions, the data has to be migrated and cleaned along the way._ | Development architecture | `Development` |
+**🏃🏼‍♀️ Data migration & clean-up 🧼** | _We have to migrate the data from the old to the new architecture. Since we have a new interface with some new assumptions, the data has to be migrated and cleaned along the way._ | Development architecture | `Development` |
 
 ### Features `Status: Building, testing and adapting`
 **🤝 Reaching feature parity for researchers & librarians 🤝**
