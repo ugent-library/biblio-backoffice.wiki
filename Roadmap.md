@@ -21,13 +21,13 @@ Feature | | Category | Status |
 Feature | | Category | Status | Audience |
 -- | -- | -- | -- | -- |
 **📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | `Design` | `Everyone` |
-**💬 Setting up communication flow** | _Allow for primary communication between researchers and librarians with statuses & message fields._ | Communication | `Design` | `Everyone` |
-**✍️ Adding authors, editors, creators** | _Restructure the way creators, editors and authors are added, in a more transparent way._ | Publication and dataset details | `Design` | `Everyone` |
+**💬 Setting up communication flow** | _Allow for primary communication between researchers and librarians with statuses & message fields._ | Communication | `DONE(TESTING)` | `Everyone` |
+**✍️ Adding authors, editors, creators** | _Restructure the way creators, editors and authors are added, in a more transparent way._ | Publication and dataset details | `Development` | `Everyone` |
 **☕️ Filter & Sort** | _Enable librarians and researchers to filter and sort in Biblio in various ways so they can do their work accordingly._ | Overview | `Development` | `Everyone` |
-**🔭 Dashboard** | _Give librarians a way to get overview on all the records to be reviewed & curated, so they can do their work accordingly._ | Overview | `Development` | `Librarians` |
-**📤 Export** | _Enable librarians to export data._ | Overview | `Development` | `Librarians` |
-**🖼 First version for data curation** | _Make sure data curators are supported in their job._ | Redesign Biblio interface | `Development` | `Librarians` |
-**🧪 Testing** | _Testing for the involved librarians during the month of October and November_ | Quality assurance | `Design` | `Librarians` |
+**🔭 Dashboard** | _Give librarians a way to get overview on all the records to be reviewed & curated, so they can do their work accordingly._ | Overview | `DONE(TESTING)` | `Librarians` |
+**📤 Export** | _Enable librarians to export data._ | Overview | `DONE(BETA)` | `Librarians` |
+**🖼 First version for data curation** | _Make sure data curators are supported in their job._ | Redesign Biblio interface | `DONE(TESTING)` | `Librarians` |
+**🧪 Testing** | _Testing for the involved librarians during the month of October and November_ | Quality assurance | `Progress` | `Librarians` |
 **🪲 Bug fixing** | _Hunting for bugs & UX crashes_ | Quality assurance | `Progress` | `Everyone` |
 **🦮 Accessibility strategy** | _Make sure where we need to improve, and plan for the future._ | Accessibility | `Analysis` | `Everyone` |
 **💬 Improve communication** | _"You don't have to sound smart, you have to make them feel smart". Make copy more accessible, and the steps more manageable._ | Accessibility | `Progress` | `Researchers` |
