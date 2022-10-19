@@ -21,9 +21,9 @@ Feature | | Category | Status |
 
 Feature | | Category | Status | Audience |
 -- | -- | -- | -- | -- |
-**📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | `Design` | `Everyone` |
+**📖 New publication policy** | _There's a new policy for publications at UGent, Biblio needs to allow and reflect this._ | Policy | `DONE(TESTING)` | `Everyone` |
 **💬 Setting up communication flow** | _Allow for primary communication between researchers and librarians with statuses & message fields._ | Communication | `DONE(TESTING)` | `Everyone` |
-**✍️ Adding authors, editors, creators** | _Restructure the way creators, editors and authors are added, in a more transparent way._ | Publication and dataset details | `Development` | `Everyone` |
+**✍️ Adding authors, editors, creators** | _Restructure the way creators, editors and authors are added, in a more transparent way._ | Publication and dataset details | `DONE(TESTING)` | `Everyone` |
 **☕️ Filter & Sort** | _Enable librarians and researchers to filter and sort in Biblio in various ways so they can do their work accordingly._ | Overview | `Development` | `Everyone` |
 **🔭 Dashboard** | _Give librarians a way to get overview on all the records to be reviewed & curated, so they can do their work accordingly._ | Overview | `DONE(TESTING)` | `Librarians` |
 **📤 Export** | _Enable librarians to export data._ | Overview | `DONE(TESTING)` | `Librarians` |
@@ -41,8 +41,9 @@ _Starting after November, we'll focus on continuous development. This means chan
 
 Feature | | Category |
 -- | -- | -- |
+**💬 In-app messaging functionality & notifications** | _Make interaction with researchers and administrative manageable_  | Collaboration and integration
+**💭 External messaging infrastructure** | _This infrastructure would make features possible such as data exchange through push notifications_  | Collaboration and integration
+**📝 _MutantDB_ database** | _A database thats tracks changes to a publication on a more detailed level._ | Development architecture |
 **🆔 Importing records with other persistent identifiers** | _For example, we need to be able to ingest datasets with other identifiers than we already have, that are industry standard._  | Data ingestion
 **🆔 Use ROR ID for Collaborative research units (SVOs)** | _Use this standardised way to refer to Collaborative research units to be able to integrate with other organisations such as GISMO_  | Collaboration and integration
-**💭 Messaging infrastructure** | _This infrastructure would make features possible such as data exchange through push notifications_  | Collaboration and integration
-**📝 _MutantDB_ database** | _A database thats tracks changes to a publication on a more detailed level._ | Development architecture |
 **🍽 Table view** | _View records in Biblio in a table view next to the list view_ | Development architecture |
