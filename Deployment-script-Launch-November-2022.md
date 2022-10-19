@@ -4,7 +4,7 @@ Context about infrastructure and interface on https://github.com/ugent-library/b
 
 | Timing | Job | Context | Issue | Status |
 | - | - | - | - | - |
-| 15-10-2022 &mdash; 20-10-2022 | **Message in old Biblio interface** | Communication to frequent users | https://github.com/ugent-library/biblio-backend/issues/713 | `Progress` |
-| DD-MM-YYYY &mdash; DD-MM-YYYY | **Embargo cronjobs** | Switch access level for records | | `Todo` |
-| 15-11-2022 &mdash; 15-11-2022 | GISMO export | Maak export records in oude en nieuwe back-office: wijzigingen en uitwisselingstrategie te bepalen | | `Todo` |
-| DD-MM-YYYY &mdash; DD-MM-YYYY | _Placeholder message_ | _Placeholder context_ | | `Placeholder` |
+| 15-10-2022 <br> &mdash; <br> 20-10-2022 | **Message in old Biblio interface** | Communication to frequent users | https://github.com/ugent-library/biblio-backend/issues/713 | `Progress` |
+| DD-MM-YYYY <br> &mdash; <br> DD-MM-YYYY | **Embargo cronjobs** | Switch access level for records | | `Todo` |
+| 15-11-2022 <br> &mdash; <br> 15-11-2022 | GISMO export | Maak export records in oude en nieuwe back-office: wijzigingen en uitwisselingstrategie te bepalen | | `Todo` |
+| DD-MM-YYYY <br> &mdash; <br> DD-MM-YYYY | _Placeholder message_ | _Placeholder context_ | | `Placeholder` |
