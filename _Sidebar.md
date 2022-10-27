@@ -5,7 +5,6 @@
 * [Features](https://github.com/ugent-library/biblio-backend/wiki/Existing-features)
 * [What's new](https://github.com/ugent-library/biblio-backend/releases)
 * [Roadmap](https://github.com/ugent-library/biblio-backend/wiki/Roadmap)
-* [Launch script November 2022](https://github.com/ugent-library/biblio-backend/wiki/Deployment-script-Launch-November-2022)
 * [Feedback and requests](https://github.com/ugent-library/biblio-backend/wiki/Give-feedback-or-make-a-feature-request)
 * [Testing](https://github.com/ugent-library/biblio-backend/wiki/Testing)
 
