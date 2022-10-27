@@ -1,4 +1,4 @@
-# Biblio Academic Bibliography – Research Space _AKA Biblio Back-end_
+# Biblio Academic Bibliography – Research Space _AKA Biblio back office_
 _An academic bibliography for publications and datasets, and an institutional repository for publications._
 
 1. [What is Biblio?](https://github.com/ugent-library/biblio-backend/wiki#what-is-biblio)
