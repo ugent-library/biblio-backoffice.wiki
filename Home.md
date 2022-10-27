@@ -2,8 +2,8 @@
 _An academic bibliography for publications and datasets, and an institutional repository for publications._
 
 1. [What is Biblio?](https://github.com/ugent-library/biblio-backoffice/wiki#what-is-biblio)
-2. [Biblio Product – Evolution](https://github.com/ugent-library/biblio-backoffice/wiki#biblio-product--evolution)
-3. [Building Biblio – Development Documentation](https://github.com/ugent-library/biblio-backoffice/wiki#building-biblio--development-documentation)
+2. [Biblio Product – Evolution](https://github.com/ugent-library/biblio-backoffice/wiki#biblio-product-evolution)
+3. [Building Biblio – Development Documentation](https://github.com/ugent-library/biblio-backoffice/wiki#building-biblio-development-documentation)
 4. [Reuse of Biblio Metadata](https://github.com/ugent-library/biblio-backoffice/wiki#reuse-of-biblio-metadata)
 
 ## What is Biblio?
@@ -24,7 +24,7 @@ Their bibliography gets reviewed and curated by librarian experts, to make sure 
 
 Find out [more about what Biblio is](https://onderzoektips.ugent.be/en/tips/00001825/) and Biblio works via the [scheduled demo's [NL and EN]](https://www.ugent.be/intranet/nl/op-het-werk/bibliotheek/biblio/demo-biblio.htm)
 
-## Biblio Product – Evolution
+## Biblio Product Evolution
 
 Page | Description
 -- | --
@@ -36,7 +36,7 @@ Page | Description
 <!-- **Integrations** | _[to be created]_ -->
 <!-- **API** | _[to be created]_ -->
 
-## Building Biblio – Development Documentation
+## Building Biblio Development Documentation
 
 Page | Description
 -- | --
