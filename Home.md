@@ -1,10 +1,10 @@
 # Biblio Academic Bibliography – Research Space _AKA Biblio back office_
 _An academic bibliography for publications and datasets, and an institutional repository for publications._
 
-1. [What is Biblio?](https://github.com/ugent-library/biblio-backend/wiki#what-is-biblio)
-2. [Biblio Product – Evolution](https://github.com/ugent-library/biblio-backend/wiki#biblio-product--evolution)
-3. [Building Biblio – Development Documentation](https://github.com/ugent-library/biblio-backend/wiki#building-biblio--development-documentation)
-4. [Reuse of Biblio Metadata](https://github.com/ugent-library/biblio-backend/wiki#reuse-of-biblio-metadata)
+1. [What is Biblio?](https://github.com/ugent-library/biblio-backoffice/wiki#what-is-biblio)
+2. [Biblio Product – Evolution](https://github.com/ugent-library/biblio-backoffice/wiki#biblio-product--evolution)
+3. [Building Biblio – Development Documentation](https://github.com/ugent-library/biblio-backoffice/wiki#building-biblio--development-documentation)
+4. [Reuse of Biblio Metadata](https://github.com/ugent-library/biblio-backoffice/wiki#reuse-of-biblio-metadata)
 
 ## What is Biblio?
 
@@ -28,11 +28,11 @@ Find out [more about what Biblio is](https://onderzoektips.ugent.be/en/tips/0000
 
 Page | Description
 -- | --
-**[Features](https://github.com/ugent-library/biblio-backend/wiki/Existing-features)** | What can Biblio do [under construction]
-**[What's new](https://github.com/ugent-library/biblio-backend/releases)** | Latest releases [under construction]
-**[Roadmap](https://github.com/ugent-library/biblio-backend/wiki/Roadmap)** | Upcoming features
-**[Feedback](https://github.com/ugent-library/biblio-backend/wiki/Give-feedback-or-make-a-feature-request)** | Give feedback on Biblio
-**[Testing](https://github.com/ugent-library/biblio-backend/wiki/Testing)** | Test rounds of Biblio
+**[Features](https://github.com/ugent-library/biblio-backoffice/wiki/Existing-features)** | What can Biblio do [under construction]
+**[What's new](https://github.com/ugent-library/biblio-backoffice/releases)** | Latest releases [under construction]
+**[Roadmap](https://github.com/ugent-library/biblio-backoffice/wiki/Roadmap)** | Upcoming features
+**[Feedback](https://github.com/ugent-library/biblio-backoffice/wiki/Give-feedback-or-make-a-feature-request)** | Give feedback on Biblio
+**[Testing](https://github.com/ugent-library/biblio-backoffice/wiki/Testing)** | Test rounds of Biblio
 <!-- **Integrations** | _[to be created]_ -->
 <!-- **API** | _[to be created]_ -->
 
@@ -40,8 +40,8 @@ Page | Description
 
 Page | Description
 -- | --
-**[Onboarding](https://github.com/ugent-library/biblio-backend/wiki/Onboarding)** | Learn how to set up your environment
-**[Validation rules](https://github.com/ugent-library/biblio-backend/wiki/Validation-rules-for-publications-and-datasets)** | Validation rules for publications and datasets
+**[Onboarding](https://github.com/ugent-library/biblio-backoffice/wiki/Onboarding)** | Learn how to set up your environment
+**[Validation rules](https://github.com/ugent-library/biblio-backoffice/wiki/Validation-rules-for-publications-and-datasets)** | Validation rules for publications and datasets
 <!-- **Team** | Documents related to team structure [to be created] -->
 <!-- **Onboarding** | Documents related to new developer onboarding [to be created] -->
 <!-- **Architecture** | Documents related to software architecture [to be linked] -->
