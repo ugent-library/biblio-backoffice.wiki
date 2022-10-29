@@ -69,8 +69,6 @@ server := &http.Server{
 
 ### Resources
 
-resources: 
-
 * https://kennethjenkins.net/posts/go-nginx-grpc/
 
 * https://brunoscheufler.com/blog/2022-04-17-routing-traffic-for-dynamic-deployments-using-traefik
