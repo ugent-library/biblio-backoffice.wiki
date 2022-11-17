@@ -20,7 +20,7 @@
 <details>
 <summary>Management</summary>
 
-* [Managing ElasticSearch indices]
+* [Managing ElasticSearch indices](https://github.com/ugent-library/biblio-backoffice/wiki/Managing-ElasticSearch-indices)
 
 </summary>
 </details>
