@@ -19,7 +19,9 @@
 </details>
 <details>
 <summary>Management</summary>
+
 * [Managing ElasticSearch indices]
+
 </summary>
 </details>
 <details>
