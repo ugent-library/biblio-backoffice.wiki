@@ -18,6 +18,11 @@
 
 </details>
 <details>
+<summary>Management</summary>
+* [Managing ElasticSearch indices]
+</summary>
+</details>
+<details>
 <summary><a href="https://github.com/ugent-library/biblio-backend/wiki/Dataset:-validation-rules">Validation rules</a></summary>
 
 * Publications
