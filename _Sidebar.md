@@ -20,6 +20,7 @@
 <details>
 <summary>Management</summary>
 
+* [Releasing a new version](https://github.com/ugent-library/biblio-backoffice/wiki/Releasing-a-new-version)
 * [Managing ElasticSearch indices](https://github.com/ugent-library/biblio-backoffice/wiki/Managing-ElasticSearch-indices)
 
 </summary>
