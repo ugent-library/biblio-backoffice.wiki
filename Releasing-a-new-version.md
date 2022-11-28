@@ -20,7 +20,7 @@ We adhere to [semantic versioning](https://semver.org/) in a pragmatic fashion. 
 
 ```bash
 git fetch
-git tag v1.00.12
+git tag v1.0.12
 git push --tags
 git push origin main
 ```
