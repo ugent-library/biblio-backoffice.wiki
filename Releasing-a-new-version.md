@@ -19,6 +19,7 @@ git merge dev
 We adhere to [semantic versioning](https://semver.org/) in a pragmatic fashion. Releases are tagged according to the scheme `vXX.YY.ZZ` where XX is a Major version (incompatible), YY is a Minor version (backward compatible) and ZZ is a Patch version (bug versions). 
 
 ```bash
+git fetch
 git tag v1.00.12
 git push --tags
 git push origin main
