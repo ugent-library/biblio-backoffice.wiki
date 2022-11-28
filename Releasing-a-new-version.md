@@ -1,4 +1,10 @@
-This page describes the various steps to prepare and create a new release of the application. A new release consists of merging changes into the `main` branch, creating a new `git tag` and creating a new [GitHub Release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository). The flow will also automatically trigger a build of a corresponding Docker image on DockerHub.
+This page describes the various steps to prepare and create a new release of the application. A new release consists of merging changes into the `main` branch, creating a new `git tag`. The flow will also automatically trigger a build of a corresponding Docker image on DockerHub.
+
+We do NOT use GitHub Releases as they are not transferrable. Instead, we [keep a CHANGELOG document](https://keepachangelog.com/en/1.0.0/).  
+
+## Step 1: Update the CHANGELOG document
+
+Update the CHANGELOG document in the `dev` branch, close the current `unreleased` cycle by assigning it the next version number. Create a new empty `unreleased` cycle which will be used to log new, future changes after the tag has been created and deployed.
 
 ## Step 1: Merging into the main branch
 
@@ -26,9 +32,3 @@ git push origin main
 ```
 
 Pushing a commit or git tag will trigger the build process on DockerHub, creating a new Docker image for the corresponding branch or tag.
-
-## Step 3: creating a new release
-
-Follow the steps in [managing releases in a repository](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) to create a new release in GitHub.
-
-Take care to add release notes. This - preferably - is a bullet list of notable changes compared to the previous versions. Refer to (closed) issues if possible. If relevant, refer to individual commits but try to avoid this as the release notes are meant for an audience beyond the development team.
