@@ -42,10 +42,10 @@ curl -XPUT -H "Content-Type: application/json" --data @publication-mapping.json 
 **Step 2: Copy the data from index 1 to index 2**
 
 ```bash
-curl -XPOST -H "Content-Type: application/json" --data @copy_index_prod_1_2.json http://es-server:9200/_reindex
+curl -XPOST -H "Content-Type: application/json" --data @copy_index_publication_prod_1_2.json http://es-server:9200/_reindex
 ```
 
-copy_index_prod_1_2.json:
+copy_index_publication_prod_1_2.json:
 ```json
 {
   "source": {
