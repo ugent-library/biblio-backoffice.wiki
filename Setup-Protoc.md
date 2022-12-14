@@ -2,7 +2,7 @@
 
 `protoc` is the compiler for [Google's Protocol Buffers](https://developers.google.com/protocol-buffers). Protocol buffers are Google's language-neutral, platform-neutral, extensible mechanism for serializing structured data – think XML, but smaller, faster, and simpler.
 
-Biblio Backend uses protocol buffers to define it's messaging formats for [gRPC](https://grpc.io/) capable API's. Instead of directly expressing the format and the API's in Go, the definitions are written in Proto, an IDL (Interface Definition Language) which allows you to describe API's in an abstract, language agnostic fashion. `protoc` will compile the `proto` definition into a target language: go, python, javascript, haskell, python,... A lot of heavy lifting is done for you.
+Biblio back office uses protocol buffers to define it's messaging formats for [gRPC](https://grpc.io/) capable API's. Instead of directly expressing the format and the API's in Go, the definitions are written in Proto, an IDL (Interface Definition Language) which allows you to describe API's in an abstract, language agnostic fashion. `protoc` will compile the `proto` definition into a target language: go, python, javascript, haskell, python,... A lot of heavy lifting is done for you.
 
 ## Setting up protoc and it's associated plugins
 
