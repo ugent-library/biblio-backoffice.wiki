@@ -10,7 +10,8 @@
 
 [WE08_2014_wos_query_result_05.txt](https://github.com/ugent-library/biblio-backend/files/9446123/WE08_2014_wos_query_result_05.txt)
 
-[multiple WoS records](https://github.com/ugent-library/biblio-backend/files/9446123/WE08_2014_wos_query_result_05.txt)
+[savedrecs-multiple-wos.txt](https://github.com/ugent-library/biblio-backoffice/files/10337405/savedrecs-multiple-wos.txt)
+
 
 # DOIs
 
