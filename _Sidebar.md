@@ -6,7 +6,8 @@
 * [What's new](https://github.com/ugent-library/biblio-backend/releases)
 * [Roadmap](https://github.com/ugent-library/biblio-backend/wiki/Roadmap)
 * [Feedback and requests](https://github.com/ugent-library/biblio-backend/wiki/Give-feedback-or-make-a-feature-request)
-* [Testing](https://github.com/ugent-library/biblio-backend/wiki/Testing)
+* [Testing with people](https://github.com/ugent-library/biblio-backend/wiki/Testing)
+* [Automated testing](https://github.com/ugent-library/biblio-backend/wiki/Automated-testing)
 
 # Building Biblio – Development Documentation
 <details>
