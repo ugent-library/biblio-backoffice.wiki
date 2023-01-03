@@ -39,9 +39,10 @@ File example:
 
 <img width="810" alt="Scherm­afbeelding 2023-01-03 om 15 15 12" src="https://user-images.githubusercontent.com/1572885/210375907-9ed55f2d-41b1-4ebc-869e-d5a744485c1d.png">
 
-Uploading:
+### 6.1. Uploading feedback
 
 <img width="1440" alt="Scherm­afbeelding 2023-01-03 om 15 15 20 (2)" src="https://user-images.githubusercontent.com/1572885/210376020-91aac96f-5f3f-433b-a07a-809e39d4bf5a.png">
+
 
 ## Editing possibilities
 
