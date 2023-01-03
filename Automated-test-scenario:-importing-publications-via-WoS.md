@@ -37,6 +37,8 @@
 
 File example:
 
+[savedrecs-multiple-wos.txt](https://github.com/ugent-library/biblio-backoffice/files/10337405/savedrecs-multiple-wos.txt)
+
 <img width="810" alt="Scherm­afbeelding 2023-01-03 om 15 15 12" src="https://user-images.githubusercontent.com/1572885/210375907-9ed55f2d-41b1-4ebc-869e-d5a744485c1d.png">
 
 ### 6.1. Uploading feedback
