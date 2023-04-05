@@ -12,6 +12,7 @@
 
 [savedrecs-multiple-wos.txt](https://github.com/ugent-library/biblio-backoffice/files/10337405/savedrecs-multiple-wos.txt)
 
+[WoS-record-with-long-titles.txt](https://github.com/ugent-library/biblio-backoffice/files/11158991/WoS-record-with-long-titles.txt)
 
 # DOIs
 
