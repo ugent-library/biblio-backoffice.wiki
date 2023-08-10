@@ -18,8 +18,11 @@
 
 10.1104/pp.110.156018
 
-# PMID
+# PubMed
 https://pubmed.ncbi.nlm.nih.gov/20460583/
+
+# arXiv
+[arXiv:2209.09560](https://arxiv.org/abs/2209.09560)
 
 # BibTeX files examples
 
