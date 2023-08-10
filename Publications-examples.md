@@ -18,6 +18,9 @@
 
 TODO
 
+# PMID
+https://pubmed.ncbi.nlm.nih.gov/20460583/
+
 # BibTeX files examples
 
 * [First example: scopus.bib.example_1.txt](https://github.com/ugent-library/biblio-backend/files/9446077/scopus.bib.example_1.txt)
