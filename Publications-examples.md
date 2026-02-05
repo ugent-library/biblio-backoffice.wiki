@@ -14,6 +14,8 @@
 
 [WoS-record-with-long-titles.txt](https://github.com/ugent-library/biblio-backoffice/files/11158991/WoS-record-with-long-titles.txt)
 
+[WoS-record-bug-test-1.txt](https://github.com/user-attachments/files/25090861/WoS-record-bug-test-1.txt)
+
 # DOIs
 
 10.1104/pp.110.156018
